@@ -6,25 +6,25 @@
  *   APP_VERSION   -> unique id of the build (used in the precache name)
  *   PRECACHE_URLS -> list of built JS/CSS files + index.html, offline page, icons...
  */
-const APP_VERSION = 'mwmgjduq';
+const APP_VERSION = 'mww6aooe';
 const PRECACHE_URLS = [
   "./",
   "offline.html",
   "manifest.json",
   "icons/icon-192.png",
   "icons/icon-512.png",
-  "assets/index-DrpGCWTG.css",
-  "assets/index-C_1mo5Vx.js",
-  "assets/About-BlpO-Oy5.js",
-  "assets/ProductsList-fiminCgU.js",
-  "assets/ProductDetails-DCcFazO8.js",
-  "assets/ProductFormModal-CiTIIYHJ.js",
-  "assets/Dashboard-DH81dk3j.js",
-  "assets/OfflineDataNotice-CXax9yp0.js",
-  "assets/Login-Pc4QT10-.js",
-  "assets/Signup-D_c3G2kT.js",
-  "assets/Profile-BsUzi2Qc.js",
-  "assets/NotFound-Bp2hQ-ZI.js",
+  "assets/index-X7ycr0EC.css",
+  "assets/index-D-HQJtcS.js",
+  "assets/About-BPVhuTUw.js",
+  "assets/ProductsList-Db1VUVEr.js",
+  "assets/ProductDetails-CLMgKTiq.js",
+  "assets/MutationError-CUm9EJ4F.js",
+  "assets/Dashboard-CUTjxSDO.js",
+  "assets/OfflineDataNotice-9jmcVAHx.js",
+  "assets/Login-7eci-rBP.js",
+  "assets/Signup-DnmmLvi5.js",
+  "assets/Profile-DfNaVmEE.js",
+  "assets/NotFound-L8a4ay_-.js",
   "index.html"
 ];
 
