@@ -2,7 +2,7 @@
 
 **React End-Term Project** · Author: Nurlan Tlek ([@Nurlan0007](https://github.com/Nurlan0007))
 
-**Live app:** _add your HTTPS URL here after deploying_
+**Live app:** https://techvault-984eb.web.app
 **Repository:** https://github.com/Nurlan0007/react-js_script (folder `final/`)
 
 TechVault is an online tech store where you **plan a complete desk setup** (laptop, monitor,
