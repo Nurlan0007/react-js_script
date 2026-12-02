@@ -1,0 +1,25 @@
+{
+  "name": "techvault-final",
+  "private": true,
+  "version": "5.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "generate:products": "node scripts/generate-products.mjs"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.15.0",
+    "firebase": "^11.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.3.1",
+    "react-router-dom": "^6.27.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
+  },
+  "description": "TechVault — tech store with Setup Builder, checkout and orders (React end-term project)"
+}

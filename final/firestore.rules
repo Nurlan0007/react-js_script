@@ -1,0 +1,68 @@
+rules_version = '2';
+
+// TechVault — Cloud Firestore security rules.
+// Paste into Firebase Console → Firestore Database → Rules, or deploy with
+// `firebase deploy --only firestore:rules`.
+//
+// The React app only hides pages from guests; THESE rules are what really protect the data.
+// Note: Firestore allows a request if ANY matching rule allows it, so every collection has
+// exactly one rule below (no broad wildcard that would bypass the validation).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function validSetup() {
+      let s = request.resource.data;
+      return s.name is string && s.name.size() >= 3 && s.name.size() <= 60
+        && s.purpose in ['gaming', 'studio', 'office', 'student', 'streaming']
+        && s.budget is number && s.budget >= 100 && s.budget <= 100000
+        && s.items is list && s.items.size() <= 50;
+    }
+
+    // ---- Private user data: only the owner can read or write ----
+
+    match /users/{uid}/cart/{docId} {
+      allow read, write: if isOwner(uid);
+    }
+
+    match /users/{uid}/favorites/{productId} {
+      allow read, write: if isOwner(uid);
+    }
+
+    match /users/{uid}/setups/{setupId} {
+      allow read, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid) && validSetup();
+    }
+
+    // Orders are created once and can afterwards only be cancelled — never edited or deleted.
+    match /users/{uid}/orders/{orderId} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid)
+        && request.resource.data.status == 'active'
+        && request.resource.data.items is list
+        && request.resource.data.items.size() > 0;
+      allow update: if isOwner(uid)
+        && resource.data.status == 'active'
+        && request.resource.data.status == 'cancelled'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'cancelledAt']);
+      allow delete: if false;
+    }
+
+    // ---- Live stock: public read; signed-in users change only the `sold` counter ----
+    // (written by the checkout / cancel transactions in src/services/ordersService.js)
+    match /inventory/{productId} {
+      allow read: if true;
+      allow write: if signedIn()
+        && request.resource.data.keys().hasOnly(['sold', 'updatedAt'])
+        && request.resource.data.sold is int
+        && request.resource.data.sold >= 0;
+    }
+  }
+}

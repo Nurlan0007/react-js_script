@@ -1,0 +1,5229 @@
+[
+  {
+    "id": 1,
+    "title": "MacBook Pro 16\" M3 Max",
+    "sku": "TV-LPT-001",
+    "category": "Laptops",
+    "brand": "Apple",
+    "price": 3499,
+    "discountPercentage": 8,
+    "rating": 4.95,
+    "stock": 14,
+    "weight": "2.16 kg",
+    "dimensions": "35.57 x 24.81 x 1.68 cm",
+    "warrantyInformation": "3-Year AppleCare+ Enterprise Protection",
+    "shippingInformation": "Ships within 24 hours via Express Courier",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "16-core CPU, 40-core GPU, 48GB Unified RAM, 1TB NVMe SSD, Liquid Retina XDR",
+    "description": "Flagship workstation laptop engineered for 3D rendering, large language model compilation, and studio mastering with 22-hour battery endurance.",
+    "tags": [
+      "workstation",
+      "m3-max",
+      "oled-xdr",
+      "creator",
+      "flagship"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-09-14",
+        "comment": "Compiles full Docker + Rust microservices in half the time of our previous workstation."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 5,
+        "date": "2026-10-02",
+        "comment": "Silent fan acoustics even under heavy Blender GPU viewport rendering."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "image": "images/products/laptop-1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "ThinkPad X1 Carbon Gen 12",
+    "sku": "TV-LPT-002",
+    "category": "Laptops",
+    "brand": "Lenovo",
+    "price": 1899,
+    "discountPercentage": 12,
+    "rating": 4.82,
+    "stock": 22,
+    "weight": "1.09 kg",
+    "dimensions": "31.28 x 21.47 x 1.49 cm",
+    "warrantyInformation": "3-Year Premier Onsite Next-Business-Day Warranty",
+    "shippingInformation": "Ships in 1-2 business days",
+    "returnPolicy": "30-Day Commercial Return Guarantee",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Intel Core Ultra 7 165U vPro, 32GB LPDDR5X, 1TB PCIe Gen4 SSD, 14\" 2.8K OLED 120Hz",
+    "description": "Ultralight MIL-STD-810H carbon-fiber weave executive notebook featuring tactile TrackPoint controls, hardware TPM 2.0, and dual Thunderbolt 4.",
+    "tags": [
+      "ultrabook",
+      "oled",
+      "business",
+      "linux-ready",
+      "lightweight"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur S.",
+        "rating": 5,
+        "date": "2026-08-29",
+        "comment": "Best keyboard travel in the industry and runs Ubuntu + Windows dual-boot effortlessly."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "image": "images/products/laptop-2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "ROG Zephyrus G16 OLED",
+    "sku": "TV-LPT-003",
+    "category": "Laptops",
+    "brand": "ASUS",
+    "price": 2399,
+    "discountPercentage": 10,
+    "rating": 4.86,
+    "stock": 7,
+    "weight": "1.85 kg",
+    "dimensions": "35.40 x 24.60 x 1.49 cm",
+    "warrantyInformation": "2-Year International Hardware Warranty",
+    "shippingInformation": "Ships in 2-3 business days",
+    "returnPolicy": "14-Day Factory Sealed & Defective Exchange",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Intel Core Ultra 9 185H, RTX 4080 12GB, 32GB RAM, 2TB SSD, 16\" 240Hz Nebula OLED",
+    "description": "CNC-milled aluminum gaming and AI engineering powerhouse combining a 240Hz G-SYNC OLED panel with vapor chamber liquid-metal cooling.",
+    "tags": [
+      "gaming",
+      "oled",
+      "rtx-4080",
+      "high-refresh",
+      "creator"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Daniyar M.",
+        "rating": 5,
+        "date": "2026-09-21",
+        "comment": "The 240Hz OLED panel and 6-speaker array rival dedicated desktop setups."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "image": "images/products/laptop-3.jpg"
+  },
+  {
+    "id": 4,
+    "title": "XPS 14 Developer Edition",
+    "sku": "TV-LPT-004",
+    "category": "Laptops",
+    "brand": "Dell",
+    "price": 1699,
+    "discountPercentage": 14,
+    "rating": 4.68,
+    "stock": 18,
+    "weight": "1.68 kg",
+    "dimensions": "32.00 x 21.59 x 1.80 cm",
+    "warrantyInformation": "2-Year ProSupport Plus with Accidental Damage",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Risk-Free Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Intel Core Ultra 7 155H, RTX 4050, 32GB LPDDR5X, 1TB SSD, 14.5\" 3.2K InfinityEdge OLED",
+    "description": "Precision-machined aluminum and Gorilla Glass Victus chassis with seamless haptic glass touchpad and edge-to-edge OLED clarity.",
+    "tags": [
+      "oled",
+      "developer",
+      "infinity-edge",
+      "compact"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Alisher B.",
+        "rating": 4.7,
+        "date": "2026-10-05",
+        "comment": "Gorgeous build quality and color accuracy out of the box."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "image": "images/products/laptop-4.jpg"
+  },
+  {
+    "id": 5,
+    "title": "iPhone 16 Pro Max 512GB",
+    "sku": "TV-SMP-005",
+    "category": "Smartphones",
+    "brand": "Apple",
+    "price": 1399,
+    "discountPercentage": 5,
+    "rating": 4.93,
+    "stock": 28,
+    "weight": "0.227 kg",
+    "dimensions": "16.30 x 7.76 x 0.82 cm",
+    "warrantyInformation": "2-Year AppleCare+ Coverage Included",
+    "shippingInformation": "Same-day dispatch on orders before 16:00",
+    "returnPolicy": "14-Day Standard Retail Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "A18 Pro 3nm Chip, 6.9\" Super Retina XDR 120Hz, 48MP Fusion + 5x Tetraprism, USB-C 10Gbps",
+    "description": "Grade 5 titanium flagship smartphone featuring dedicated Camera Control, 4K120 ProRes video recording directly to external SSDs, and Wi-Fi 7.",
+    "tags": [
+      "5g",
+      "titanium",
+      "prores",
+      "flagship",
+      "usb-c"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Madina N.",
+        "rating": 5,
+        "date": "2026-10-12",
+        "comment": "Battery easily lasts two full workdays and 4K120 video stabilization is unmatched."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "image": "images/products/phone-1.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Galaxy S25 Ultra 512GB",
+    "sku": "TV-SMP-006",
+    "category": "Smartphones",
+    "brand": "Samsung",
+    "price": 1299,
+    "discountPercentage": 9,
+    "rating": 4.89,
+    "stock": 19,
+    "weight": "0.232 kg",
+    "dimensions": "16.23 x 7.90 x 0.86 cm",
+    "warrantyInformation": "2-Year Samsung Care+ Authorized Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Satisfaction Return Guarantee",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Snapdragon 8 Gen 4 for Galaxy, 12GB RAM, 6.8\" Dynamic AMOLED 2X Anti-Reflective, S-Pen",
+    "description": "Anti-reflective Gorilla Armor titanium smartphone with integrated Bluetooth S-Pen, 200MP quad-telephoto camera array, and Samsung DeX desktop mode.",
+    "tags": [
+      "amoled",
+      "s-pen",
+      "200mp",
+      "android",
+      "flagship"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Ruslan K.",
+        "rating": 5,
+        "date": "2026-09-19",
+        "comment": "The anti-reflective display coating makes outdoor reading effortless."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "image": "images/products/phone-2.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Pixel 9 Pro XL 256GB",
+    "sku": "TV-SMP-007",
+    "category": "Smartphones",
+    "brand": "Google",
+    "price": 1099,
+    "discountPercentage": 11,
+    "rating": 4.81,
+    "stock": 9,
+    "weight": "0.221 kg",
+    "dimensions": "16.28 x 7.66 x 0.85 cm",
+    "warrantyInformation": "2-Year Google Preferred Care Warranty",
+    "shippingInformation": "Ships in 1-2 business days",
+    "returnPolicy": "15-Day Easy Return Window",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Google Tensor G4, 16GB RAM, 6.8\" Super Actua LTPO OLED (3000 nits), Triple 50MP/48MP/48MP",
+    "description": "Reference Android engineering device with 7 years of guaranteed OS & security updates, 3000-nit Super Actua OLED, and on-device Gemini Nano.",
+    "tags": [
+      "pixel",
+      "android",
+      "camera",
+      "oled",
+      "ai-native"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Sanzhar T.",
+        "rating": 4.8,
+        "date": "2026-10-08",
+        "comment": "Still photography dynamic range and skin tone accuracy are extraordinary."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "image": "images/products/phone-3.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Xperia 1 VI Creator Edition",
+    "sku": "TV-SMP-008",
+    "category": "Smartphones",
+    "brand": "Sony",
+    "price": 1199,
+    "discountPercentage": 7,
+    "rating": 4.72,
+    "stock": 0,
+    "weight": "0.192 kg",
+    "dimensions": "16.20 x 7.40 x 0.82 cm",
+    "warrantyInformation": "2-Year Sony Pro Imaging Warranty",
+    "shippingInformation": "Pre-Order batch dispatches in 7 business days",
+    "returnPolicy": "30-Day Pre-Order Cancellation & Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Snapdragon 8 Gen 3, 12GB RAM, 512GB + microSDXC, Continuous 85-170mm Optical Telephoto, 3.5mm DAC",
+    "description": "Built for Alpha camera cinematographers with a true continuous optical zoom lens, two-stage physical shutter button, and audiophile 3.5mm jack.",
+    "tags": [
+      "creator",
+      "optical-zoom",
+      "audiophile",
+      "pre-order"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Viktor P.",
+        "rating": 4.7,
+        "date": "2026-08-15",
+        "comment": "Works as an external 4K OLED monitor for my Sony A7 IV camera via USB-C."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "image": "images/products/phone-4.jpg"
+  },
+  {
+    "id": 9,
+    "title": "iPad Pro 13\" M4 Tandem OLED",
+    "sku": "TV-TBL-009",
+    "category": "Tablets",
+    "brand": "Apple",
+    "price": 1499,
+    "discountPercentage": 6,
+    "rating": 4.94,
+    "stock": 16,
+    "weight": "0.579 kg",
+    "dimensions": "28.16 x 21.55 x 0.51 cm",
+    "warrantyInformation": "2-Year AppleCare+ Coverage",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Guarantee",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Apple M4 10-core CPU/GPU, 16GB RAM, 512GB SSD, Ultra Retina XDR Tandem OLED, 5.1mm thin",
+    "description": "Ultra-thin 5.1mm slate featuring breakthrough Tandem OLED dual-layer luminance, Apple Pencil Pro squeeze/barrel-roll haptics, and Thunderbolt 4.",
+    "tags": [
+      "tandem-oled",
+      "m4",
+      "stylus",
+      "creator",
+      "ulkeslim"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Kamila A.",
+        "rating": 5,
+        "date": "2026-09-30",
+        "comment": "Tandem OLED contrast makes HDR photo grading and illustration pure joy."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "image": "images/products/tablet-1.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Galaxy Tab S10 Ultra 14.6\"",
+    "sku": "TV-TBL-010",
+    "category": "Tablets",
+    "brand": "Samsung",
+    "price": 1199,
+    "discountPercentage": 10,
+    "rating": 4.84,
+    "stock": 12,
+    "weight": "0.718 kg",
+    "dimensions": "32.64 x 20.86 x 0.54 cm",
+    "warrantyInformation": "2-Year Samsung Authorized Warranty",
+    "shippingInformation": "Ships in 1-2 business days",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "14.6\" Dynamic AMOLED 2X 120Hz, 12GB RAM, 512GB Storage, IP68 Water Resistant, S-Pen Included",
+    "description": "Expansive 14.6-inch IP68 water-and-dust resistant AMOLED canvas bundled with a low-latency S-Pen for multi-window engineering diagrams.",
+    "tags": [
+      "amoled",
+      "s-pen",
+      "ip68",
+      "large-screen"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Nurlan T.",
+        "rating": 5,
+        "date": "2026-10-18",
+        "comment": "Having the S-Pen included in the box and IP68 durability makes it unbeatable for lectures."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "image": "images/products/tablet-2.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Surface Pro 11 OLED Business",
+    "sku": "TV-TBL-011",
+    "category": "Tablets",
+    "brand": "Microsoft",
+    "price": 1349,
+    "discountPercentage": 11,
+    "rating": 4.75,
+    "stock": 6,
+    "weight": "0.895 kg",
+    "dimensions": "28.70 x 20.90 x 0.93 cm",
+    "warrantyInformation": "3-Year Microsoft Complete Commercial Plan",
+    "shippingInformation": "Ships in 2 business days",
+    "returnPolicy": "30-Day Commercial Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Snapdragon X Elite 12-Core, 16GB LPDDR5X, 512GB Removable Gen4 SSD, 13\" 120Hz OLED Kickstand",
+    "description": "2-in-1 detachable workstation tablet with integrated 165-degree fluid kickstand, user-replaceable M.2 SSD bay, and dual USB4 ports.",
+    "tags": [
+      "2-in-1",
+      "oled",
+      "windows-11",
+      "detachable"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Askar D.",
+        "rating": 4.8,
+        "date": "2026-09-11",
+        "comment": "Runs full desktop VS Code and Docker containers with 14 hours of real battery life."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "image": "images/products/tablet-3.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Wacom Movink 13 OLED Pen Display",
+    "sku": "TV-TBL-012",
+    "category": "Tablets",
+    "brand": "Wacom",
+    "price": 749,
+    "discountPercentage": 5,
+    "rating": 4.88,
+    "stock": 15,
+    "weight": "0.420 kg",
+    "dimensions": "31.95 x 20.52 x 0.40 cm",
+    "warrantyInformation": "2-Year Wacom Pro Care Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Studio Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "13.3\" Samsung OLED 100% DCI-P3 Pantone Validated, Wacom Pro Pen 3 (8192 levels), 4mm profile",
+    "description": "Professional creative pen display featuring zero-parallax Corning Gorilla Glass, 10-bit Pantone calibrated color, and battery-free Pro Pen 3.",
+    "tags": [
+      "wacom",
+      "oled",
+      "illustration",
+      "pantone"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Zarina M.",
+        "rating": 4.9,
+        "date": "2026-10-01",
+        "comment": "At 420 grams it slips right next to my laptop in the same sleeve."
+      }
+    ],
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "image": "images/products/tablet-4.jpg"
+  },
+  {
+    "id": 13,
+    "title": "WH-1000XM5 Wireless ANC Studio",
+    "sku": "TV-AUD-013",
+    "category": "Audio",
+    "brand": "Sony",
+    "price": 399,
+    "discountPercentage": 15,
+    "rating": 4.91,
+    "stock": 34,
+    "weight": "0.250 kg",
+    "dimensions": "22.48 x 18.50 x 7.62 cm",
+    "warrantyInformation": "2-Year Sony Audio Warranty",
+    "shippingInformation": "Same-day dispatch",
+    "returnPolicy": "30-Day Risk-Free Audition Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "8-Mic Auto NC Optimizer, Integrated V1 + QN1 Processors, 30mm Carbon Fiber Driver, LDAC 990kbps",
+    "description": "Industry-benchmark active noise-canceling over-ear headphones with multipoint Bluetooth 5.3, 30-hour battery life, and crystal-clear beamforming mics.",
+    "tags": [
+      "anc",
+      "ldac",
+      "wireless",
+      "headphones",
+      "bestseller"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Olzhas R.",
+        "rating": 5,
+        "date": "2026-10-14",
+        "comment": "Blocks out open-office chatter and airplane cabin roar completely."
+      }
+    ],
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "image": "images/products/headphones-1.jpg"
+  },
+  {
+    "id": 14,
+    "title": "AirPods Max USB-C Lossless",
+    "sku": "TV-AUD-014",
+    "category": "Audio",
+    "brand": "Apple",
+    "price": 549,
+    "discountPercentage": 7,
+    "rating": 4.78,
+    "stock": 11,
+    "weight": "0.384 kg",
+    "dimensions": "18.73 x 16.86 x 8.34 cm",
+    "warrantyInformation": "2-Year AppleCare+ for Headphones",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Standard Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Apple H2 Acoustic Architecture, Anodized Aluminum Cups, Personalized Spatial Audio, USB-C Audio",
+    "description": "Acoustically engineered over-ear headphones with breathable knit-mesh canopy, Digital Crown volume precision, and theatrical Dolby Atmos Spatial Audio.",
+    "tags": [
+      "spatial-audio",
+      "usb-c",
+      "anc",
+      "aluminum"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana K.",
+        "rating": 4.8,
+        "date": "2026-09-25",
+        "comment": "Transparency mode sounds completely natural during long remote pair-programming calls."
+      }
+    ],
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "image": "images/products/headphones-2.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Sennheiser HD 660S2 Open-Back",
+    "sku": "TV-AUD-015",
+    "category": "Audio",
+    "brand": "Sennheiser",
+    "price": 599,
+    "discountPercentage": 12,
+    "rating": 4.92,
+    "stock": 8,
+    "weight": "0.260 kg",
+    "dimensions": "24.00 x 19.50 x 10.50 cm",
+    "warrantyInformation": "2-Year Sennheiser Audiophile Global Warranty",
+    "shippingInformation": "Ships in 1-2 business days",
+    "returnPolicy": "30-Day Audiophile Home Trial",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "300-Ohm Ultra-Light Aluminum Voice Coil, 38mm Airflow Transducer, 4.4mm Pentaconn Balanced + 6.3mm",
+    "description": "Reference open-back audiophile headphones crafted in Ireland with extended sub-bass resonance, velour earpads, and zero listener fatigue.",
+    "tags": [
+      "audiophile",
+      "open-back",
+      "balanced",
+      "reference"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Maxim L.",
+        "rating": 5,
+        "date": "2026-08-19",
+        "comment": "Soundstage imaging and midrange vocals are breathtaking on a desktop DAC/Amp."
+      }
+    ],
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "image": "images/products/headphones-3.jpg"
+  },
+  {
+    "id": 16,
+    "title": "Shure SM7dB Active Preamp Mic",
+    "sku": "TV-AUD-016",
+    "category": "Audio",
+    "brand": "Shure",
+    "price": 499,
+    "discountPercentage": 6,
+    "rating": 4.96,
+    "stock": 20,
+    "weight": "0.837 kg",
+    "dimensions": "19.80 x 13.40 x 9.60 cm",
+    "warrantyInformation": "2-Year Shure Broadcast Hardware Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Studio Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Cardioid Dynamic Capsule, Built-in +18dB/+28dB Klark Teknik Preamp, XLR Phantom Power, Air Suspension",
+    "description": "Legendary broadcast dynamic vocal microphone upgraded with an active inline preamp that delivers up to +28dB of clean, ultra-low-noise gain.",
+    "tags": [
+      "microphone",
+      "broadcast",
+      "xlr",
+      "studio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Arman Z.",
+        "rating": 5,
+        "date": "2026-10-03",
+        "comment": "No external Cloudlifter needed anymore—plugs straight into our Focusrite interface."
+      }
+    ],
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "image": "images/products/microphone-1.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Keychron Q1 Max QMK/VIA Custom",
+    "sku": "TV-ACC-017",
+    "category": "Accessories",
+    "brand": "Keychron",
+    "price": 219,
+    "discountPercentage": 10,
+    "rating": 4.9,
+    "stock": 26,
+    "weight": "1.724 kg",
+    "dimensions": "32.75 x 14.50 x 3.58 cm",
+    "warrantyInformation": "1-Year Keychron Mechanical Warranty",
+    "shippingInformation": "Same-day dispatch",
+    "returnPolicy": "30-Day Return Guarantee",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Full CNC 6063 Aluminum, Double-Gasket Mount, 2.4GHz 1000Hz + Bluetooth 5.1 + USB-C, Hot-Swappable",
+    "description": "Heavy-duty 75% custom mechanical keyboard with open-source QMK/VIA keymap firmware, double-shot PBT keycaps, and multi-layer acoustic foam.",
+    "tags": [
+      "keyboard",
+      "mechanical",
+      "qmk",
+      "aluminum",
+      "wireless"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Nurlan T.",
+        "rating": 5,
+        "date": "2026-10-20",
+        "comment": "Deep thocky acoustics right out of the box and browser-based VIA key remapping is instant."
+      }
+    ],
+    "connectivity": [
+      "USB-C"
+    ],
+    "image": "images/products/keyboard-1.jpg"
+  },
+  {
+    "id": 18,
+    "title": "MX Master 3S Performance Mouse",
+    "sku": "TV-ACC-018",
+    "category": "Accessories",
+    "brand": "Logitech",
+    "price": 99,
+    "discountPercentage": 15,
+    "rating": 4.88,
+    "stock": 45,
+    "weight": "0.141 kg",
+    "dimensions": "12.49 x 8.43 x 5.10 cm",
+    "warrantyInformation": "2-Year Logitech Hardware Warranty",
+    "shippingInformation": "Same-day dispatch",
+    "returnPolicy": "30-Day Return Guarantee",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "8000 DPI Darkfield Glass Sensor, MagSpeed Electromagnetic Wheel, Quiet Click Switches, Logi Bolt",
+    "description": "Ergonomic sculpted productivity mouse capable of scrolling 1,000 lines per second silently and tracking flawlessly on 4mm clear glass desks.",
+    "tags": [
+      "mouse",
+      "ergonomic",
+      "magspeed",
+      "developer",
+      "bestseller"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Bekzat K.",
+        "rating": 5,
+        "date": "2026-09-07",
+        "comment": "Horizontal thumb scroll wheel is essential for wide spreadsheets and timelines."
+      }
+    ],
+    "connectivity": [
+      "USB-C"
+    ],
+    "image": "images/products/mouse-1.jpg"
+  },
+  {
+    "id": 19,
+    "title": "CalDigit TS4 Thunderbolt 4 Dock",
+    "sku": "TV-ACC-019",
+    "category": "Accessories",
+    "brand": "CalDigit",
+    "price": 399,
+    "discountPercentage": 8,
+    "rating": 4.92,
+    "stock": 5,
+    "weight": "0.640 kg",
+    "dimensions": "14.10 x 11.30 x 4.20 cm",
+    "warrantyInformation": "2-Year CalDigit Pro Dock Warranty",
+    "shippingInformation": "Ships in 1-2 business days",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "18 Total Ports, 98W Host Charging, 2.5GbE Ethernet, Dual 6K 60Hz Display Support, UHS-II SD 4.0",
+    "description": "Single-cable workstation hub delivering 98W power delivery, 2.5 Gigabit Ethernet, three Thunderbolt 4 downstream ports, and 20W front USB-C PD.",
+    "tags": [
+      "thunderbolt-4",
+      "dock",
+      "2.5gbe",
+      "workstation"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Serik M.",
+        "rating": 5,
+        "date": "2026-10-11",
+        "comment": "Drives dual 4K 144Hz monitors and charges my 16-inch MacBook Pro over one cable."
+      }
+    ],
+    "connectivity": [
+      "USB-C"
+    ],
+    "image": "images/products/hub-1.jpg"
+  },
+  {
+    "id": 20,
+    "title": "Samsung T9 4TB USB 3.2x2 SSD",
+    "sku": "TV-ACC-020",
+    "category": "Accessories",
+    "brand": "Samsung",
+    "price": 349,
+    "discountPercentage": 18,
+    "rating": 4.87,
+    "stock": 31,
+    "weight": "0.122 kg",
+    "dimensions": "8.80 x 6.00 x 1.40 cm",
+    "warrantyInformation": "5-Year Samsung Limited SSD Warranty",
+    "shippingInformation": "Same-day dispatch",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "4TB NVMe Flash, 2000 MB/s Read & Write, Dynamic Thermal Guard, 3-Meter Drop Resistant, AES 256-bit",
+    "description": "Pocket-sized rugged external NVMe SSD sustaining 2,000 MB/s sequential throughput for raw 8K video libraries and virtual machine snapshots.",
+    "tags": [
+      "ssd",
+      "nvme",
+      "storage",
+      "4tb",
+      "usb-c"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Yerkebulan A.",
+        "rating": 4.9,
+        "date": "2026-09-28",
+        "comment": "Sustains full write speed without thermal throttling during 300GB backups."
+      }
+    ],
+    "connectivity": [
+      "USB-C"
+    ],
+    "image": "images/products/storage-1.jpg"
+  },
+  {
+    "id": 21,
+    "title": "Apple Watch Ultra 2 Black Titanium",
+    "sku": "TV-WRB-021",
+    "category": "Wearables",
+    "brand": "Apple",
+    "price": 799,
+    "discountPercentage": 6,
+    "rating": 4.91,
+    "stock": 17,
+    "weight": "0.061 kg",
+    "dimensions": "4.90 x 4.40 x 1.44 cm",
+    "warrantyInformation": "2-Year AppleCare+ for Apple Watch Ultra",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Standard Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "49mm Satin Black Grade 5 Titanium, 3000-Nit Sapphire Display, Dual-Frequency L1+L5 GPS, 100m Dive",
+    "description": "Rugged endurance smartwatch featuring a customizable Action button, EN13319 dive computer certification, 86dB emergency siren, and 72-hour low-power mode.",
+    "tags": [
+      "titanium",
+      "gps",
+      "smartwatch",
+      "dive",
+      "rugged"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Kuanysh B.",
+        "rating": 5,
+        "date": "2026-10-16",
+        "comment": "Dual-frequency GPS tracks mountain trail switchbacks in Almaty with pinpoint accuracy."
+      }
+    ],
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "image": "images/products/smartwatch-1.jpg"
+  },
+  {
+    "id": 22,
+    "title": "Garmin Fenix 8 AMOLED Sapphire 47mm",
+    "sku": "TV-WRB-022",
+    "category": "Wearables",
+    "brand": "Garmin",
+    "price": 1099,
+    "discountPercentage": 5,
+    "rating": 4.94,
+    "stock": 9,
+    "weight": "0.073 kg",
+    "dimensions": "4.70 x 4.70 x 1.38 cm",
+    "warrantyInformation": "2-Year Garmin Adventure Warranty",
+    "shippingInformation": "Ships in 1-2 business days",
+    "returnPolicy": "30-Day Return Guarantee",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "1.4\" Sapphire AMOLED, 16-Day Battery Life, Built-in LED Flashlight, Leakproof Inductive Buttons",
+    "description": "Multisport expedition GPS watch with preloaded TopoActive maps, dive-rated inductive metal buttons, voice command speaker/mic, and 16-day battery.",
+    "tags": [
+      "garmin",
+      "amoled",
+      "expedition",
+      "gps",
+      "sapphire"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dastan E.",
+        "rating": 5,
+        "date": "2026-09-22",
+        "comment": "Two full weeks of battery life with AMOLED and an integrated LED flashlight I use daily."
+      }
+    ],
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "image": "images/products/smartwatch-2.jpg"
+  },
+  {
+    "id": 23,
+    "title": "Oura Ring Gen 4 Brushed Titanium",
+    "sku": "TV-WRB-023",
+    "category": "Wearables",
+    "brand": "Oura",
+    "price": 399,
+    "discountPercentage": 8,
+    "rating": 4.76,
+    "stock": 21,
+    "weight": "0.004 kg",
+    "dimensions": "2.10 x 2.10 x 0.28 cm",
+    "warrantyInformation": "2-Year Oura Hardware Protection",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Size Exchange & Return Guarantee",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "All-Titanium Recessed Sensor Interior, 18-Path Smart Sensing PPG, SpO2, HRV & Skin Temp, 8-Day Battery",
+    "description": "Screen-free biometric smart ring utilizing 18-path recessed optical sensors for clinical-grade sleep staging, heart-rate variability, and recovery tracking.",
+    "tags": [
+      "smart-ring",
+      "biometrics",
+      "titanium",
+      "sleep-tracking"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aigerim S.",
+        "rating": 4.8,
+        "date": "2026-10-09",
+        "comment": "Completely flush interior sensors feel just like a normal wedding band."
+      }
+    ],
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "image": "images/products/ring-1.jpg"
+  },
+  {
+    "id": 24,
+    "title": "XREAL Air 2 Ultra AR Spatial Glasses",
+    "sku": "TV-WRB-024",
+    "category": "Wearables",
+    "brand": "XREAL",
+    "price": 699,
+    "discountPercentage": 10,
+    "rating": 4.73,
+    "stock": 0,
+    "weight": "0.080 kg",
+    "dimensions": "14.85 x 5.14 x 4.60 cm",
+    "warrantyInformation": "1-Year XREAL Developer Hardware Warranty",
+    "shippingInformation": "Pre-Order dispatches in 5 business days",
+    "returnPolicy": "30-Day Pre-Order Return Guarantee",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Dual Sony Micro-OLED 120Hz, 52° FOV, 6DoF Dual 3D Environment Sensors, Electrochromic Dimming",
+    "description": "Titanium-frame 6DoF spatial computing glasses projecting a virtual triple-monitor 120Hz workspace from any USB-C DisplayPort laptop or handheld.",
+    "tags": [
+      "ar-glasses",
+      "micro-oled",
+      "spatial",
+      "pre-order"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Nurlan T.",
+        "rating": 4.8,
+        "date": "2026-10-04",
+        "comment": "Three virtual floating terminal monitors on a plane seat without anyone peeking."
+      }
+    ],
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "image": "images/products/glasses-1.jpg"
+  },
+  {
+    "id": 25,
+    "title": "Lenovo ThinkBook 14 G7",
+    "sku": "TV-LPT-025",
+    "category": "Laptops",
+    "brand": "Lenovo",
+    "price": 2969,
+    "discountPercentage": 25,
+    "rating": 4.83,
+    "stock": 26,
+    "weight": "1.94 kg",
+    "dimensions": "54.2 x 27.7 x 5.6 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "AMD Ryzen 9, 64GB RAM, 2TB NVMe SSD, 16\" Mini-LED",
+    "description": "Lenovo ThinkBook 14 G7: a portable workstation for coding, design and everyday work. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Thunderbolt",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "student",
+      "laptops"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 4,
+        "date": "2026-05-06",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/laptop-5.jpg"
+  },
+  {
+    "id": 26,
+    "title": "ASUS Zenbook S 14",
+    "sku": "TV-LPT-026",
+    "category": "Laptops",
+    "brand": "ASUS",
+    "price": 3089,
+    "discountPercentage": 0,
+    "rating": 4.9,
+    "stock": 43,
+    "weight": "2.17 kg",
+    "dimensions": "6.8 x 8.8 x 7.6 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Intel Core Ultra 9, 64GB RAM, 2TB NVMe SSD, 15.6\" IPS 165Hz",
+    "description": "ASUS Zenbook S 14: a portable workstation for coding, design and everyday work. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "student",
+      "business",
+      "laptops"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana S.",
+        "rating": 5,
+        "date": "2026-06-14",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/laptop-1.jpg"
+  },
+  {
+    "id": 27,
+    "title": "Dell XPS 13 Plus",
+    "sku": "TV-LPT-027",
+    "category": "Laptops",
+    "brand": "Dell",
+    "price": 1019,
+    "discountPercentage": 0,
+    "rating": 3.71,
+    "stock": 37,
+    "weight": "2.44 kg",
+    "dimensions": "21.5 x 5.8 x 1.5 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Intel Core Ultra 7, 64GB RAM, 1TB NVMe SSD, 16\" Mini-LED",
+    "description": "Dell XPS 13 Plus: a portable workstation for coding, design and everyday work. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Thunderbolt",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "gaming",
+      "laptops"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-07-08",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/laptop-2.jpg"
+  },
+  {
+    "id": 28,
+    "title": "HP Spectre x360 16",
+    "sku": "TV-LPT-028",
+    "category": "Laptops",
+    "brand": "HP",
+    "price": 749,
+    "discountPercentage": 0,
+    "rating": 4.19,
+    "stock": 17,
+    "weight": "2.03 kg",
+    "dimensions": "56.2 x 33.4 x 3.9 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Intel Core Ultra 7, 32GB RAM, 1TB NVMe SSD, 15.6\" IPS 165Hz",
+    "description": "HP Spectre x360 16: a portable workstation for coding, design and everyday work. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "USB-A",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "ultrabook",
+      "oled",
+      "laptops"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 5,
+        "date": "2026-01-28",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/laptop-3.jpg"
+  },
+  {
+    "id": 29,
+    "title": "Acer Swift Go 16",
+    "sku": "TV-LPT-029",
+    "category": "Laptops",
+    "brand": "Acer",
+    "price": 2979,
+    "discountPercentage": 25,
+    "rating": 4.18,
+    "stock": 65,
+    "weight": "1.87 kg",
+    "dimensions": "6.0 x 15.8 x 4.7 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Intel Core Ultra 7, 32GB RAM, 2TB NVMe SSD, 16\" Mini-LED",
+    "description": "Acer Swift Go 16: a portable workstation for coding, design and everyday work. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Thunderbolt",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "gaming",
+      "business",
+      "laptops"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-03-05",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-01-18",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 3,
+        "date": "2026-10-25",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/laptop-4.jpg"
+  },
+  {
+    "id": 30,
+    "title": "MSI Stealth 17",
+    "sku": "TV-LPT-030",
+    "category": "Laptops",
+    "brand": "MSI",
+    "price": 2619,
+    "discountPercentage": 20,
+    "rating": 4.53,
+    "stock": 2,
+    "weight": "1.25 kg",
+    "dimensions": "34.8 x 5.6 x 1.3 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Intel Core Ultra 7, 16GB RAM, 512GB NVMe SSD, 16\" Mini-LED",
+    "description": "MSI Stealth 17: a portable workstation for coding, design and everyday work. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "USB-A",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "creator",
+      "ultrabook",
+      "laptops"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 4,
+        "date": "2026-06-17",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/laptop-5.jpg"
+  },
+  {
+    "id": 31,
+    "title": "Razer Blade 15",
+    "sku": "TV-LPT-031",
+    "category": "Laptops",
+    "brand": "Razer",
+    "price": 3229,
+    "discountPercentage": 0,
+    "rating": 4.62,
+    "stock": 16,
+    "weight": "2.48 kg",
+    "dimensions": "44.8 x 21.3 x 7.7 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "AMD Ryzen 9, 32GB RAM, 1TB NVMe SSD, 16\" Mini-LED",
+    "description": "Razer Blade 15: a portable workstation for coding, design and everyday work. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Thunderbolt",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "creator",
+      "oled",
+      "laptops"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 3,
+        "date": "2026-03-09",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 5,
+        "date": "2026-10-15",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Saule T.",
+        "rating": 4,
+        "date": "2026-06-22",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/laptop-1.jpg"
+  },
+  {
+    "id": 32,
+    "title": "Framework Laptop 13 DIY",
+    "sku": "TV-LPT-032",
+    "category": "Laptops",
+    "brand": "Framework",
+    "price": 2329,
+    "discountPercentage": 0,
+    "rating": 3.88,
+    "stock": 0,
+    "weight": "1.21 kg",
+    "dimensions": "18.5 x 19.0 x 2.9 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "Intel Core Ultra 7, 32GB RAM, 512GB NVMe SSD, 15.6\" IPS 165Hz",
+    "description": "Framework Laptop 13 DIY: a portable workstation for coding, design and everyday work. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Thunderbolt",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "creator",
+      "business",
+      "laptops"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Ilya P.",
+        "rating": 3,
+        "date": "2026-02-12",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 4,
+        "date": "2026-09-26",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 4,
+        "date": "2026-01-25",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/laptop-2.jpg"
+  },
+  {
+    "id": 33,
+    "title": "ASUS Vivobook Pro 15",
+    "sku": "TV-LPT-033",
+    "category": "Laptops",
+    "brand": "ASUS",
+    "price": 2419,
+    "discountPercentage": 0,
+    "rating": 4.95,
+    "stock": 48,
+    "weight": "2.31 kg",
+    "dimensions": "60.0 x 26.8 x 4.7 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Intel Core Ultra 7, 16GB RAM, 1TB NVMe SSD, 15.6\" IPS 165Hz",
+    "description": "ASUS Vivobook Pro 15: a portable workstation for coding, design and everyday work. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Thunderbolt",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "business",
+      "ultrabook",
+      "laptops"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana S.",
+        "rating": 4,
+        "date": "2026-01-27",
+        "comment": "Great value for the price, setup took two minutes."
+      }
+    ],
+    "image": "images/products/laptop-3.jpg"
+  },
+  {
+    "id": 34,
+    "title": "Dell Inspiron 16 Plus",
+    "sku": "TV-LPT-034",
+    "category": "Laptops",
+    "brand": "Dell",
+    "price": 3289,
+    "discountPercentage": 0,
+    "rating": 4.9,
+    "stock": 4,
+    "weight": "1.86 kg",
+    "dimensions": "51.3 x 7.0 x 6.1 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Intel Core Ultra 9, 32GB RAM, 2TB NVMe SSD, 16\" Mini-LED",
+    "description": "Dell Inspiron 16 Plus: a portable workstation for coding, design and everyday work. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Thunderbolt",
+      "HDMI",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "gaming",
+      "business",
+      "laptops"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 3,
+        "date": "2026-10-22",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 5,
+        "date": "2026-01-02",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/laptop-4.jpg"
+  },
+  {
+    "id": 35,
+    "title": "Samsung Galaxy A56",
+    "sku": "TV-PHN-035",
+    "category": "Smartphones",
+    "brand": "Samsung",
+    "price": 539,
+    "discountPercentage": 0,
+    "rating": 3.82,
+    "stock": 50,
+    "weight": "0.21 kg",
+    "dimensions": "24.5 x 37.1 x 6.6 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Dimensity 8300, 16GB RAM, 512GB, 6.5\" AMOLED 120Hz, 5500mAh",
+    "description": "Samsung Galaxy A56: a daily-driver phone with a strong camera and all-day battery. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "tags": [
+      "budget",
+      "smartphones"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-11-05",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 5,
+        "date": "2026-10-14",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/phone-1.jpg"
+  },
+  {
+    "id": 36,
+    "title": "Google Pixel 9a",
+    "sku": "TV-PHN-036",
+    "category": "Smartphones",
+    "brand": "Google",
+    "price": 419,
+    "discountPercentage": 0,
+    "rating": 4.52,
+    "stock": 21,
+    "weight": "0.21 kg",
+    "dimensions": "11.3 x 36.7 x 3.3 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Tensor G4, 16GB RAM, 256GB, 6.7\" AMOLED 120Hz, 5000mAh",
+    "description": "Google Pixel 9a: a daily-driver phone with a strong camera and all-day battery. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "tags": [
+      "foldable",
+      "budget",
+      "smartphones"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 3,
+        "date": "2026-03-21",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-08-15",
+        "comment": "Great value for the price, setup took two minutes."
+      }
+    ],
+    "image": "images/products/phone-2.jpg"
+  },
+  {
+    "id": 37,
+    "title": "Xiaomi Redmi Note 14 Pro",
+    "sku": "TV-PHN-037",
+    "category": "Smartphones",
+    "brand": "Xiaomi",
+    "price": 699,
+    "discountPercentage": 0,
+    "rating": 4.66,
+    "stock": 5,
+    "weight": "0.20 kg",
+    "dimensions": "20.7 x 13.6 x 7.5 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Dimensity 8300, 16GB RAM, 128GB, 6.1\" AMOLED 120Hz, 5500mAh",
+    "description": "Xiaomi Redmi Note 14 Pro: a daily-driver phone with a strong camera and all-day battery. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "tags": [
+      "android",
+      "camera",
+      "smartphones"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 4,
+        "date": "2026-07-21",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 5,
+        "date": "2026-10-12",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/phone-3.jpg"
+  },
+  {
+    "id": 38,
+    "title": "OnePlus 13R",
+    "sku": "TV-PHN-038",
+    "category": "Smartphones",
+    "brand": "OnePlus",
+    "price": 1789,
+    "discountPercentage": 8,
+    "rating": 4.66,
+    "stock": 53,
+    "weight": "0.24 kg",
+    "dimensions": "21.9 x 25.5 x 6.0 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Dimensity 8300, 12GB RAM, 128GB, 6.7\" AMOLED 120Hz, 4500mAh",
+    "description": "OnePlus 13R: a daily-driver phone with a strong camera and all-day battery. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "tags": [
+      "flagship",
+      "android",
+      "smartphones"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-02-08",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-08-14",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/phone-4.jpg"
+  },
+  {
+    "id": 39,
+    "title": "Nothing Phone (3a)",
+    "sku": "TV-PHN-039",
+    "category": "Smartphones",
+    "brand": "Nothing",
+    "price": 1599,
+    "discountPercentage": 0,
+    "rating": 4.34,
+    "stock": 10,
+    "weight": "0.19 kg",
+    "dimensions": "31.7 x 32.0 x 7.3 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "Tensor G4, 16GB RAM, 128GB, 6.7\" AMOLED 120Hz, 4500mAh",
+    "description": "Nothing Phone (3a): a daily-driver phone with a strong camera and all-day battery. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "tags": [
+      "foldable",
+      "android",
+      "smartphones"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-06-11",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/phone-1.jpg"
+  },
+  {
+    "id": 40,
+    "title": "Motorola Edge 50 Pro",
+    "sku": "TV-PHN-040",
+    "category": "Smartphones",
+    "brand": "Motorola",
+    "price": 1049,
+    "discountPercentage": 0,
+    "rating": 4.41,
+    "stock": 80,
+    "weight": "0.22 kg",
+    "dimensions": "44.4 x 25.0 x 2.2 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Snapdragon 8 Gen 3, 12GB RAM, 512GB, 6.5\" AMOLED 120Hz, 5500mAh",
+    "description": "Motorola Edge 50 Pro: a daily-driver phone with a strong camera and all-day battery. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "tags": [
+      "camera",
+      "budget",
+      "smartphones"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 5,
+        "date": "2026-11-11",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/phone-2.jpg"
+  },
+  {
+    "id": 41,
+    "title": "Sony Xperia 10 VI",
+    "sku": "TV-PHN-041",
+    "category": "Smartphones",
+    "brand": "Sony",
+    "price": 509,
+    "discountPercentage": 0,
+    "rating": 4.75,
+    "stock": 23,
+    "weight": "0.17 kg",
+    "dimensions": "42.6 x 4.8 x 7.8 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Tensor G4, 12GB RAM, 256GB, 6.5\" AMOLED 120Hz, 5000mAh",
+    "description": "Sony Xperia 10 VI: a daily-driver phone with a strong camera and all-day battery. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "tags": [
+      "camera",
+      "android",
+      "smartphones"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-11-22",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 4,
+        "date": "2026-08-14",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 4,
+        "date": "2026-11-24",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/phone-3.jpg"
+  },
+  {
+    "id": 42,
+    "title": "Honor Magic 7 Lite",
+    "sku": "TV-PHN-042",
+    "category": "Smartphones",
+    "brand": "Honor",
+    "price": 1519,
+    "discountPercentage": 0,
+    "rating": 4.23,
+    "stock": 0,
+    "weight": "0.25 kg",
+    "dimensions": "15.1 x 29.5 x 7.7 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Dimensity 8300, 16GB RAM, 128GB, 6.1\" AMOLED 120Hz, 4500mAh",
+    "description": "Honor Magic 7 Lite: a daily-driver phone with a strong camera and all-day battery. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "tags": [
+      "foldable",
+      "camera",
+      "smartphones"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-11-28",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 3,
+        "date": "2026-04-14",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/phone-4.jpg"
+  },
+  {
+    "id": 43,
+    "title": "Samsung Galaxy Z Flip 6",
+    "sku": "TV-PHN-043",
+    "category": "Smartphones",
+    "brand": "Samsung",
+    "price": 1029,
+    "discountPercentage": 5,
+    "rating": 4.51,
+    "stock": 78,
+    "weight": "0.18 kg",
+    "dimensions": "6.6 x 36.4 x 5.0 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Tensor G4, 12GB RAM, 512GB, 6.1\" AMOLED 120Hz, 5500mAh",
+    "description": "Samsung Galaxy Z Flip 6: a daily-driver phone with a strong camera and all-day battery. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "tags": [
+      "camera",
+      "flagship",
+      "smartphones"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 3,
+        "date": "2026-05-23",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/phone-1.jpg"
+  },
+  {
+    "id": 44,
+    "title": "Google Pixel 9 Pro Fold",
+    "sku": "TV-PHN-044",
+    "category": "Smartphones",
+    "brand": "Google",
+    "price": 659,
+    "discountPercentage": 0,
+    "rating": 4.39,
+    "stock": 73,
+    "weight": "0.19 kg",
+    "dimensions": "40.4 x 38.9 x 4.1 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Dimensity 8300, 8GB RAM, 128GB, 6.1\" AMOLED 120Hz, 5500mAh",
+    "description": "Google Pixel 9 Pro Fold: a daily-driver phone with a strong camera and all-day battery. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "NFC",
+      "5G"
+    ],
+    "tags": [
+      "budget",
+      "flagship",
+      "smartphones"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 4,
+        "date": "2026-06-20",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/phone-2.jpg"
+  },
+  {
+    "id": 45,
+    "title": "Samsung Galaxy Tab S10 FE",
+    "sku": "TV-TAB-045",
+    "category": "Tablets",
+    "brand": "Samsung",
+    "price": 869,
+    "discountPercentage": 22,
+    "rating": 3.99,
+    "stock": 12,
+    "weight": "0.85 kg",
+    "dimensions": "53.9 x 27.1 x 4.1 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "13\" AMOLED, 12GB RAM, 512GB, stylus support",
+    "description": "Samsung Galaxy Tab S10 FE: a tablet for notes, drawing and media on the go. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "media",
+      "tablet",
+      "tablets"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 5,
+        "date": "2026-03-13",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/tablet-1.jpg"
+  },
+  {
+    "id": 46,
+    "title": "Lenovo Tab P12 Pro",
+    "sku": "TV-TAB-046",
+    "category": "Tablets",
+    "brand": "Lenovo",
+    "price": 879,
+    "discountPercentage": 9,
+    "rating": 3.91,
+    "stock": 80,
+    "weight": "0.70 kg",
+    "dimensions": "15.7 x 7.7 x 2.2 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "14.5\" OLED, 12GB RAM, 256GB, stylus support",
+    "description": "Lenovo Tab P12 Pro: a tablet for notes, drawing and media on the go. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "stylus",
+      "student",
+      "tablets"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 3,
+        "date": "2026-04-21",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-11-14",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 4,
+        "date": "2026-11-17",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/tablet-2.jpg"
+  },
+  {
+    "id": 47,
+    "title": "Xiaomi Pad 7 Pro",
+    "sku": "TV-TAB-047",
+    "category": "Tablets",
+    "brand": "Xiaomi",
+    "price": 1369,
+    "discountPercentage": 0,
+    "rating": 3.67,
+    "stock": 58,
+    "weight": "0.46 kg",
+    "dimensions": "59.7 x 9.8 x 6.7 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "13\" AMOLED, 16GB RAM, 256GB, stylus support",
+    "description": "Xiaomi Pad 7 Pro: a tablet for notes, drawing and media on the go. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "media",
+      "student",
+      "tablets"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 5,
+        "date": "2026-09-01",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-05-16",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/tablet-3.jpg"
+  },
+  {
+    "id": 48,
+    "title": "Microsoft Surface Go 4",
+    "sku": "TV-TAB-048",
+    "category": "Tablets",
+    "brand": "Microsoft",
+    "price": 1219,
+    "discountPercentage": 0,
+    "rating": 4.97,
+    "stock": 49,
+    "weight": "0.50 kg",
+    "dimensions": "15.3 x 4.2 x 5.1 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "11\" OLED, 16GB RAM, 128GB, stylus support",
+    "description": "Microsoft Surface Go 4: a tablet for notes, drawing and media on the go. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "tablet",
+      "student",
+      "tablets"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-10-07",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-03-19",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-08-02",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/tablet-4.jpg"
+  },
+  {
+    "id": 49,
+    "title": "OnePlus Pad 2",
+    "sku": "TV-TAB-049",
+    "category": "Tablets",
+    "brand": "OnePlus",
+    "price": 749,
+    "discountPercentage": 0,
+    "rating": 4.59,
+    "stock": 38,
+    "weight": "0.47 kg",
+    "dimensions": "33.3 x 6.3 x 3.9 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "12.4\" OLED, 8GB RAM, 128GB, stylus support",
+    "description": "OnePlus Pad 2: a tablet for notes, drawing and media on the go. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "student",
+      "media",
+      "tablets"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Ilya P.",
+        "rating": 3,
+        "date": "2026-09-03",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-01-02",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/tablet-1.jpg"
+  },
+  {
+    "id": 50,
+    "title": "Huawei MatePad 11.5",
+    "sku": "TV-TAB-050",
+    "category": "Tablets",
+    "brand": "Huawei",
+    "price": 809,
+    "discountPercentage": 0,
+    "rating": 4.96,
+    "stock": 0,
+    "weight": "0.63 kg",
+    "dimensions": "47.8 x 13.2 x 7.8 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "12.4\" LCD 144Hz, 12GB RAM, 128GB, stylus support",
+    "description": "Huawei MatePad 11.5: a tablet for notes, drawing and media on the go. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi",
+      "5G"
+    ],
+    "tags": [
+      "tablet",
+      "tablets"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana S.",
+        "rating": 3,
+        "date": "2026-06-17",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 4,
+        "date": "2026-02-17",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/tablet-2.jpg"
+  },
+  {
+    "id": 51,
+    "title": "Samsung Galaxy Tab S9+",
+    "sku": "TV-TAB-051",
+    "category": "Tablets",
+    "brand": "Samsung",
+    "price": 1539,
+    "discountPercentage": 0,
+    "rating": 3.87,
+    "stock": 51,
+    "weight": "0.67 kg",
+    "dimensions": "47.0 x 26.7 x 1.8 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "13\" LCD 144Hz, 8GB RAM, 512GB, stylus support",
+    "description": "Samsung Galaxy Tab S9+: a tablet for notes, drawing and media on the go. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi"
+    ],
+    "tags": [
+      "note-taking",
+      "tablet",
+      "tablets"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana S.",
+        "rating": 3,
+        "date": "2026-08-10",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 3,
+        "date": "2026-04-08",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 3,
+        "date": "2026-08-13",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/tablet-3.jpg"
+  },
+  {
+    "id": 52,
+    "title": "Lenovo Tab Extreme",
+    "sku": "TV-TAB-052",
+    "category": "Tablets",
+    "brand": "Lenovo",
+    "price": 1549,
+    "discountPercentage": 15,
+    "rating": 4.7,
+    "stock": 16,
+    "weight": "0.83 kg",
+    "dimensions": "51.4 x 37.1 x 3.8 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "11\" LCD 144Hz, 16GB RAM, 256GB, stylus support",
+    "description": "Lenovo Tab Extreme: a tablet for notes, drawing and media on the go. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth",
+      "Wi-Fi",
+      "5G"
+    ],
+    "tags": [
+      "media",
+      "tablets"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-05-14",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 5,
+        "date": "2026-07-10",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/tablet-4.jpg"
+  },
+  {
+    "id": 53,
+    "title": "Sony WH-CH720N",
+    "sku": "TV-AUD-053",
+    "category": "Audio",
+    "brand": "Sony",
+    "price": 529,
+    "discountPercentage": 7,
+    "rating": 4.71,
+    "stock": 44,
+    "weight": "0.12 kg",
+    "dimensions": "8.0 x 18.1 x 2.9 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Active noise cancelling, 30h battery",
+    "description": "Sony WH-CH720N: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C"
+    ],
+    "tags": [
+      "microphone",
+      "speaker",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 4,
+        "date": "2026-09-17",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 3,
+        "date": "2026-10-23",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 5,
+        "date": "2026-03-26",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/headphones-4.jpg"
+  },
+  {
+    "id": 54,
+    "title": "Bose QuietComfort Ultra",
+    "sku": "TV-AUD-054",
+    "category": "Audio",
+    "brand": "Bose",
+    "price": 329,
+    "discountPercentage": 0,
+    "rating": 4.59,
+    "stock": 71,
+    "weight": "0.35 kg",
+    "dimensions": "32.7 x 23.7 x 5.3 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "Spatial audio, wired monitoring",
+    "description": "Bose QuietComfort Ultra: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "3.5mm"
+    ],
+    "tags": [
+      "headphones",
+      "anc",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 4,
+        "date": "2026-05-10",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 4,
+        "date": "2026-02-24",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/headphones-1.jpg"
+  },
+  {
+    "id": 55,
+    "title": "Sennheiser Momentum 4",
+    "sku": "TV-AUD-055",
+    "category": "Audio",
+    "brand": "Sennheiser",
+    "price": 79,
+    "discountPercentage": 8,
+    "rating": 3.98,
+    "stock": 26,
+    "weight": "0.43 kg",
+    "dimensions": "16.0 x 11.5 x 6.1 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Studio reference tuning, 50h battery",
+    "description": "Sennheiser Momentum 4: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C"
+    ],
+    "tags": [
+      "anc",
+      "speaker",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-05-02",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-01-08",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-06-01",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/headphones-2.jpg"
+  },
+  {
+    "id": 56,
+    "title": "JBL Tour One M2",
+    "sku": "TV-AUD-056",
+    "category": "Audio",
+    "brand": "JBL",
+    "price": 299,
+    "discountPercentage": 19,
+    "rating": 4.6,
+    "stock": 67,
+    "weight": "0.58 kg",
+    "dimensions": "44.4 x 12.4 x 7.5 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Studio reference tuning, 30h battery",
+    "description": "JBL Tour One M2: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "tags": [
+      "microphone",
+      "headphones",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-01-25",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-04-10",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/headphones-3.jpg"
+  },
+  {
+    "id": 57,
+    "title": "Audio-Technica ATH-M50xBT2",
+    "sku": "TV-AUD-057",
+    "category": "Audio",
+    "brand": "Audio-Technica",
+    "price": 549,
+    "discountPercentage": 0,
+    "rating": 4.9,
+    "stock": 48,
+    "weight": "0.43 kg",
+    "dimensions": "58.9 x 9.7 x 4.2 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Active noise cancelling, 50h battery",
+    "description": "Audio-Technica ATH-M50xBT2: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C"
+    ],
+    "tags": [
+      "headphones",
+      "podcast",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Ilya P.",
+        "rating": 3,
+        "date": "2026-04-12",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/headphones-4.jpg"
+  },
+  {
+    "id": 58,
+    "title": "Shure MV7+ Podcast Mic",
+    "sku": "TV-AUD-058",
+    "category": "Audio",
+    "brand": "Shure",
+    "price": 619,
+    "discountPercentage": 0,
+    "rating": 4.01,
+    "stock": 52,
+    "weight": "0.85 kg",
+    "dimensions": "20.5 x 23.2 x 3.4 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Condenser capsule, Built-in headphone output",
+    "description": "Shure MV7+ Podcast Mic: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "3.5mm"
+    ],
+    "tags": [
+      "microphone",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-03-04",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 4,
+        "date": "2026-06-02",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 5,
+        "date": "2026-06-10",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/microphone-2.jpg"
+  },
+  {
+    "id": 59,
+    "title": "Beyerdynamic DT 770 Pro",
+    "sku": "TV-AUD-059",
+    "category": "Audio",
+    "brand": "Beyerdynamic",
+    "price": 619,
+    "discountPercentage": 0,
+    "rating": 4.69,
+    "stock": 62,
+    "weight": "0.78 kg",
+    "dimensions": "18.4 x 16.7 x 1.1 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Dynamic capsule, 24-bit/48kHz",
+    "description": "Beyerdynamic DT 770 Pro: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "tags": [
+      "podcast",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-08-18",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 5,
+        "date": "2026-01-10",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Saule T.",
+        "rating": 4,
+        "date": "2026-10-24",
+        "comment": "Great value for the price, setup took two minutes."
+      }
+    ],
+    "image": "images/products/headphones-1.jpg"
+  },
+  {
+    "id": 60,
+    "title": "Rode NT-USB+ Mic",
+    "sku": "TV-AUD-060",
+    "category": "Audio",
+    "brand": "Rode",
+    "price": 489,
+    "discountPercentage": 0,
+    "rating": 4.02,
+    "stock": 56,
+    "weight": "0.68 kg",
+    "dimensions": "9.3 x 33.0 x 2.5 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Condenser capsule, 24-bit/48kHz",
+    "description": "Rode NT-USB+ Mic: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C"
+    ],
+    "tags": [
+      "microphone",
+      "podcast",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-06-03",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 3,
+        "date": "2026-03-22",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/microphone-3.jpg"
+  },
+  {
+    "id": 61,
+    "title": "JBL Charge 5 Speaker",
+    "sku": "TV-AUD-061",
+    "category": "Audio",
+    "brand": "JBL",
+    "price": 419,
+    "discountPercentage": 19,
+    "rating": 4.94,
+    "stock": 55,
+    "weight": "0.26 kg",
+    "dimensions": "56.9 x 33.7 x 3.9 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Deep bass radiator, 20h battery",
+    "description": "JBL Charge 5 Speaker: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "3.5mm"
+    ],
+    "tags": [
+      "anc",
+      "speaker",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 4,
+        "date": "2026-11-09",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 3,
+        "date": "2026-06-14",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 5,
+        "date": "2026-07-07",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/speaker-1.jpg"
+  },
+  {
+    "id": 62,
+    "title": "Sennheiser HD 600",
+    "sku": "TV-AUD-062",
+    "category": "Audio",
+    "brand": "Sennheiser",
+    "price": 349,
+    "discountPercentage": 21,
+    "rating": 3.87,
+    "stock": 24,
+    "weight": "0.15 kg",
+    "dimensions": "14.7 x 39.0 x 2.7 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Spatial audio, wired monitoring",
+    "description": "Sennheiser HD 600: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "3.5mm"
+    ],
+    "tags": [
+      "anc",
+      "studio",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 5,
+        "date": "2026-01-11",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/headphones-2.jpg"
+  },
+  {
+    "id": 63,
+    "title": "JBL Live Pro 2",
+    "sku": "TV-AUD-063",
+    "category": "Audio",
+    "brand": "JBL",
+    "price": 359,
+    "discountPercentage": 0,
+    "rating": 4.57,
+    "stock": 16,
+    "weight": "1.01 kg",
+    "dimensions": "7.5 x 38.1 x 2.2 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Studio reference tuning, wired monitoring",
+    "description": "JBL Live Pro 2: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "XLR"
+    ],
+    "tags": [
+      "speaker",
+      "studio",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Ilya P.",
+        "rating": 5,
+        "date": "2026-07-01",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-06-09",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/earbuds-1.jpg"
+  },
+  {
+    "id": 64,
+    "title": "Rode PodMic USB",
+    "sku": "TV-AUD-064",
+    "category": "Audio",
+    "brand": "Rode",
+    "price": 479,
+    "discountPercentage": 7,
+    "rating": 3.69,
+    "stock": 62,
+    "weight": "0.76 kg",
+    "dimensions": "52.9 x 33.7 x 5.8 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Dynamic capsule, Built-in headphone output",
+    "description": "Rode PodMic USB: audio gear for focused work, calls, music and content creation. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "XLR"
+    ],
+    "tags": [
+      "anc",
+      "audio"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 3,
+        "date": "2026-08-16",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/microphone-1.jpg"
+  },
+  {
+    "id": 65,
+    "title": "Anker 7-in-1 USB-C Hub",
+    "sku": "TV-ACC-065",
+    "category": "Accessories",
+    "brand": "Anker",
+    "price": 129,
+    "discountPercentage": 0,
+    "rating": 3.68,
+    "stock": 36,
+    "weight": "0.60 kg",
+    "dimensions": "34.1 x 23.3 x 3.5 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Aluminium body, 4K@60Hz HDMI, USB 3.2 Gen 2",
+    "description": "Anker 7-in-1 USB-C Hub: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "USB-A",
+      "DisplayPort"
+    ],
+    "tags": [
+      "webcam",
+      "charger",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana S.",
+        "rating": 3,
+        "date": "2026-04-11",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 3,
+        "date": "2026-05-23",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 3,
+        "date": "2026-04-06",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/hub-2.jpg"
+  },
+  {
+    "id": 66,
+    "title": "CalDigit Thunderbolt 4 Dock",
+    "sku": "TV-ACC-066",
+    "category": "Accessories",
+    "brand": "CalDigit",
+    "price": 99,
+    "discountPercentage": 0,
+    "rating": 3.93,
+    "stock": 23,
+    "weight": "1.02 kg",
+    "dimensions": "9.7 x 30.5 x 7.7 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Aluminium body, Dual 4K displays, USB 3.2 Gen 2",
+    "description": "CalDigit Thunderbolt 4 Dock: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "USB-A",
+      "DisplayPort"
+    ],
+    "tags": [
+      "streaming",
+      "hub",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-01-18",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 3,
+        "date": "2026-06-26",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/hub-1.jpg"
+  },
+  {
+    "id": 67,
+    "title": "Satechi Multiport Adapter V2",
+    "sku": "TV-ACC-067",
+    "category": "Accessories",
+    "brand": "Satechi",
+    "price": 109,
+    "discountPercentage": 12,
+    "rating": 4.43,
+    "stock": 31,
+    "weight": "0.68 kg",
+    "dimensions": "18.4 x 26.1 x 5.4 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Compact travel design, 100W pass-through, USB 3.2 Gen 2",
+    "description": "Satechi Multiport Adapter V2: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "USB-A",
+      "DisplayPort"
+    ],
+    "tags": [
+      "webcam",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana S.",
+        "rating": 4,
+        "date": "2026-11-07",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Timur B.",
+        "rating": 4,
+        "date": "2026-04-13",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/hub-2.jpg"
+  },
+  {
+    "id": 68,
+    "title": "Ugreen 100W GaN Charger",
+    "sku": "TV-ACC-068",
+    "category": "Accessories",
+    "brand": "Ugreen",
+    "price": 179,
+    "discountPercentage": 15,
+    "rating": 4.71,
+    "stock": 75,
+    "weight": "1.08 kg",
+    "dimensions": "53.7 x 29.8 x 7.2 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Fast-charge PD 3.1, 4 ports",
+    "description": "Ugreen 100W GaN Charger: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "USB-A"
+    ],
+    "tags": [
+      "webcam",
+      "streaming",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 5,
+        "date": "2026-07-20",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Saule T.",
+        "rating": 4,
+        "date": "2026-01-17",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-09-23",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/charger-1.jpg"
+  },
+  {
+    "id": 69,
+    "title": "CalDigit Element Hub",
+    "sku": "TV-ACC-069",
+    "category": "Accessories",
+    "brand": "CalDigit",
+    "price": 199,
+    "discountPercentage": 0,
+    "rating": 4.98,
+    "stock": 0,
+    "weight": "0.15 kg",
+    "dimensions": "41.3 x 12.1 x 1.6 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "Compact travel design, 100W pass-through, USB 3.2 Gen 2",
+    "description": "CalDigit Element Hub: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "USB-A",
+      "DisplayPort"
+    ],
+    "tags": [
+      "webcam",
+      "travel",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-08-08",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-02-08",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/hub-1.jpg"
+  },
+  {
+    "id": 70,
+    "title": "Logitech C920 Pro Webcam",
+    "sku": "TV-ACC-070",
+    "category": "Accessories",
+    "brand": "Logitech",
+    "price": 339,
+    "discountPercentage": 0,
+    "rating": 4.33,
+    "stock": 23,
+    "weight": "0.89 kg",
+    "dimensions": "55.7 x 29.5 x 3.9 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "4K30 video, privacy shutter",
+    "description": "Logitech C920 Pro Webcam: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-A"
+    ],
+    "tags": [
+      "desk",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-08-17",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 5,
+        "date": "2026-01-18",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 4,
+        "date": "2026-05-05",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/webcam-1.jpg"
+  },
+  {
+    "id": 71,
+    "title": "Elgato Facecam MK.2",
+    "sku": "TV-ACC-071",
+    "category": "Accessories",
+    "brand": "Elgato",
+    "price": 159,
+    "discountPercentage": 19,
+    "rating": 4.16,
+    "stock": 61,
+    "weight": "0.76 kg",
+    "dimensions": "18.2 x 27.6 x 4.6 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "4K30 video, privacy shutter",
+    "description": "Elgato Facecam MK.2: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-A"
+    ],
+    "tags": [
+      "webcam",
+      "travel",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 4,
+        "date": "2026-03-20",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 5,
+        "date": "2026-11-19",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 5,
+        "date": "2026-11-02",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/webcam-1.jpg"
+  },
+  {
+    "id": 72,
+    "title": "Elgato Key Light Air",
+    "sku": "TV-ACC-072",
+    "category": "Accessories",
+    "brand": "Elgato",
+    "price": 199,
+    "discountPercentage": 17,
+    "rating": 4.49,
+    "stock": 31,
+    "weight": "0.77 kg",
+    "dimensions": "51.3 x 12.5 x 7.2 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Plug-and-play, adjustable height",
+    "description": "Elgato Key Light Air: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "USB-A"
+    ],
+    "tags": [
+      "charger",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 4,
+        "date": "2026-03-13",
+        "comment": "Great value for the price, setup took two minutes."
+      }
+    ],
+    "image": "images/products/desk-1.jpg"
+  },
+  {
+    "id": 73,
+    "title": "Belkin MagSafe Stand",
+    "sku": "TV-ACC-073",
+    "category": "Accessories",
+    "brand": "Belkin",
+    "price": 279,
+    "discountPercentage": 7,
+    "rating": 4.7,
+    "stock": 37,
+    "weight": "0.79 kg",
+    "dimensions": "30.5 x 14.8 x 7.8 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Plug-and-play, app control",
+    "description": "Belkin MagSafe Stand: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C"
+    ],
+    "tags": [
+      "streaming",
+      "hub",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-11-27",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 3,
+        "date": "2026-03-20",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 4,
+        "date": "2026-04-03",
+        "comment": "Great value for the price, setup took two minutes."
+      }
+    ],
+    "image": "images/products/charger-2.jpg"
+  },
+  {
+    "id": 74,
+    "title": "Satechi Laptop Riser Pro",
+    "sku": "TV-ACC-074",
+    "category": "Accessories",
+    "brand": "Satechi",
+    "price": 209,
+    "discountPercentage": 17,
+    "rating": 4.22,
+    "stock": 0,
+    "weight": "0.78 kg",
+    "dimensions": "38.9 x 11.8 x 4.2 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Desk-mounted, USB-C powered",
+    "description": "Satechi Laptop Riser Pro: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-A"
+    ],
+    "tags": [
+      "travel",
+      "charger",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-02-05",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-02-21",
+        "comment": "Great value for the price, setup took two minutes."
+      }
+    ],
+    "image": "images/products/desk-2.jpg"
+  },
+  {
+    "id": 75,
+    "title": "Elgato Stream Deck MK.2",
+    "sku": "TV-ACC-075",
+    "category": "Accessories",
+    "brand": "Elgato",
+    "price": 199,
+    "discountPercentage": 18,
+    "rating": 4.37,
+    "stock": 0,
+    "weight": "0.38 kg",
+    "dimensions": "47.6 x 3.2 x 3.7 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Plug-and-play, adjustable height",
+    "description": "Elgato Stream Deck MK.2: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "USB-A"
+    ],
+    "tags": [
+      "webcam",
+      "charger",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana S.",
+        "rating": 3,
+        "date": "2026-08-17",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-11-06",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/desk-3.jpg"
+  },
+  {
+    "id": 76,
+    "title": "Elgato 4K Capture Card",
+    "sku": "TV-ACC-076",
+    "category": "Accessories",
+    "brand": "Elgato",
+    "price": 339,
+    "discountPercentage": 0,
+    "rating": 4.93,
+    "stock": 45,
+    "weight": "1.20 kg",
+    "dimensions": "59.5 x 9.5 x 3.8 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Plug-and-play, USB-C powered",
+    "description": "Elgato 4K Capture Card: a desk accessory that connects and powers the rest of your setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C"
+    ],
+    "tags": [
+      "travel",
+      "desk",
+      "accessories"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-05-21",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Saule T.",
+        "rating": 3,
+        "date": "2026-06-28",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/desk-1.jpg"
+  },
+  {
+    "id": 77,
+    "title": "Garmin Forerunner 265",
+    "sku": "TV-WRB-077",
+    "category": "Wearables",
+    "brand": "Garmin",
+    "price": 669,
+    "discountPercentage": 0,
+    "rating": 4.77,
+    "stock": 37,
+    "weight": "0.05 kg",
+    "dimensions": "17.7 x 10.1 x 1.1 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Transflective display, Sleep coaching, 7-day battery",
+    "description": "Garmin Forerunner 265: a wearable for health tracking and notifications. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "tags": [
+      "health",
+      "fitness",
+      "wearables"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Ilya P.",
+        "rating": 3,
+        "date": "2026-03-03",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      }
+    ],
+    "image": "images/products/smartwatch-3.jpg"
+  },
+  {
+    "id": 78,
+    "title": "Samsung Galaxy Watch 7",
+    "sku": "TV-WRB-078",
+    "category": "Wearables",
+    "brand": "Samsung",
+    "price": 639,
+    "discountPercentage": 0,
+    "rating": 4.15,
+    "stock": 10,
+    "weight": "0.03 kg",
+    "dimensions": "6.9 x 18.8 x 7.1 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Transflective display, GPS dual-band, 7-day battery",
+    "description": "Samsung Galaxy Watch 7: a wearable for health tracking and notifications. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "tags": [
+      "gps",
+      "smartwatch",
+      "wearables"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-01-14",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 4,
+        "date": "2026-04-07",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/smartwatch-4.jpg"
+  },
+  {
+    "id": 79,
+    "title": "Fitbit Charge 6",
+    "sku": "TV-WRB-079",
+    "category": "Wearables",
+    "brand": "Fitbit",
+    "price": 629,
+    "discountPercentage": 14,
+    "rating": 4.72,
+    "stock": 12,
+    "weight": "0.04 kg",
+    "dimensions": "16.6 x 32.5 x 5.6 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Sapphire lens, Sleep coaching, 7-day battery",
+    "description": "Fitbit Charge 6: a wearable for health tracking and notifications. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "tags": [
+      "smartwatch",
+      "gps",
+      "wearables"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-04-17",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-03-25",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/band-1.jpg"
+  },
+  {
+    "id": 80,
+    "title": "Huawei Watch GT 5",
+    "sku": "TV-WRB-080",
+    "category": "Wearables",
+    "brand": "Huawei",
+    "price": 139,
+    "discountPercentage": 0,
+    "rating": 4.28,
+    "stock": 5,
+    "weight": "0.01 kg",
+    "dimensions": "22.9 x 31.5 x 6.8 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Sapphire lens, GPS dual-band, 14-day battery",
+    "description": "Huawei Watch GT 5: a wearable for health tracking and notifications. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "tags": [
+      "smartwatch",
+      "gps",
+      "wearables"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-03-14",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 3,
+        "date": "2026-09-15",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/smartwatch-1.jpg"
+  },
+  {
+    "id": 81,
+    "title": "Amazfit Balance 2",
+    "sku": "TV-WRB-081",
+    "category": "Wearables",
+    "brand": "Amazfit",
+    "price": 119,
+    "discountPercentage": 11,
+    "rating": 4.01,
+    "stock": 2,
+    "weight": "0.05 kg",
+    "dimensions": "59.0 x 29.8 x 6.1 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Transflective display, GPS dual-band, 14-day battery",
+    "description": "Amazfit Balance 2: a wearable for health tracking and notifications. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "tags": [
+      "gps",
+      "smartwatch",
+      "wearables"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 3,
+        "date": "2026-06-22",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-11-28",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 4,
+        "date": "2026-04-21",
+        "comment": "Great value for the price, setup took two minutes."
+      }
+    ],
+    "image": "images/products/smartwatch-2.jpg"
+  },
+  {
+    "id": 82,
+    "title": "Polar Vantage V3",
+    "sku": "TV-WRB-082",
+    "category": "Wearables",
+    "brand": "Polar",
+    "price": 569,
+    "discountPercentage": 0,
+    "rating": 4.93,
+    "stock": 43,
+    "weight": "0.02 kg",
+    "dimensions": "52.6 x 32.0 x 7.9 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "AMOLED display, ECG + SpO2, 7-day battery",
+    "description": "Polar Vantage V3: a wearable for health tracking and notifications. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "tags": [
+      "health",
+      "fitness",
+      "wearables"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-03-18",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-10-21",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/smartwatch-3.jpg"
+  },
+  {
+    "id": 83,
+    "title": "Garmin Venu 3",
+    "sku": "TV-WRB-083",
+    "category": "Wearables",
+    "brand": "Garmin",
+    "price": 139,
+    "discountPercentage": 0,
+    "rating": 4.89,
+    "stock": 17,
+    "weight": "0.05 kg",
+    "dimensions": "8.8 x 35.2 x 0.8 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Transflective display, ECG + SpO2, 7-day battery",
+    "description": "Garmin Venu 3: a wearable for health tracking and notifications. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "tags": [
+      "fitness",
+      "running",
+      "wearables"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 3,
+        "date": "2026-02-10",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/smartwatch-4.jpg"
+  },
+  {
+    "id": 84,
+    "title": "Samsung Galaxy Ring",
+    "sku": "TV-WRB-084",
+    "category": "Wearables",
+    "brand": "Samsung",
+    "price": 469,
+    "discountPercentage": 0,
+    "rating": 4.23,
+    "stock": 22,
+    "weight": "0.05 kg",
+    "dimensions": "43.4 x 17.7 x 1.2 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Sapphire lens, Sleep coaching, 7-day battery",
+    "description": "Samsung Galaxy Ring: a wearable for health tracking and notifications. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "NFC"
+    ],
+    "tags": [
+      "gps",
+      "fitness",
+      "wearables"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 5,
+        "date": "2026-01-15",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-07-19",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-04-08",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/ring-2.jpg"
+  },
+  {
+    "id": 85,
+    "title": "Dell UltraSharp U2724D",
+    "sku": "TV-MON-085",
+    "category": "Monitors",
+    "brand": "Dell",
+    "price": 1369,
+    "discountPercentage": 0,
+    "rating": 4.34,
+    "stock": 18,
+    "weight": "9.37 kg",
+    "dimensions": "5.3 x 5.1 x 1.1 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "24\" Nano IPS, 1080p @ 240Hz, HDR400",
+    "description": "Dell UltraSharp U2724D: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI"
+    ],
+    "tags": [
+      "monitor",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 4,
+        "date": "2026-09-05",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 4,
+        "date": "2026-11-07",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/monitor-1.jpg"
+  },
+  {
+    "id": 86,
+    "title": "LG UltraGear 27GR95QE",
+    "sku": "TV-MON-086",
+    "category": "Monitors",
+    "brand": "LG",
+    "price": 1299,
+    "discountPercentage": 0,
+    "rating": 3.92,
+    "stock": 13,
+    "weight": "6.47 kg",
+    "dimensions": "8.9 x 16.4 x 3.4 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "27\" Nano IPS, 4K @ 75Hz, 98% DCI-P3",
+    "description": "LG UltraGear 27GR95QE: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI",
+      "DisplayPort"
+    ],
+    "tags": [
+      "color-accurate",
+      "gaming",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 3,
+        "date": "2026-11-26",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/monitor-2.jpg"
+  },
+  {
+    "id": 87,
+    "title": "ASUS ProArt PA279CRV",
+    "sku": "TV-MON-087",
+    "category": "Monitors",
+    "brand": "ASUS",
+    "price": 869,
+    "discountPercentage": 14,
+    "rating": 4.55,
+    "stock": 11,
+    "weight": "6.31 kg",
+    "dimensions": "44.5 x 21.7 x 5.1 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "32\" VA, 5K @ 165Hz, HDR400",
+    "description": "ASUS ProArt PA279CRV: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI"
+    ],
+    "tags": [
+      "usb-c",
+      "gaming",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-10-06",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-01-15",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/monitor-3.jpg"
+  },
+  {
+    "id": 88,
+    "title": "Samsung Odyssey G7 32\"",
+    "sku": "TV-MON-088",
+    "category": "Monitors",
+    "brand": "Samsung",
+    "price": 299,
+    "discountPercentage": 0,
+    "rating": 3.94,
+    "stock": 0,
+    "weight": "5.35 kg",
+    "dimensions": "21.4 x 12.7 x 1.0 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "27\" Nano IPS, 4K @ 144Hz, HDR True Black 400",
+    "description": "Samsung Odyssey G7 32\": an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "DisplayPort"
+    ],
+    "tags": [
+      "gaming",
+      "ultrawide",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-11-24",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/monitor-4.jpg"
+  },
+  {
+    "id": 89,
+    "title": "BenQ PD2706U",
+    "sku": "TV-MON-089",
+    "category": "Monitors",
+    "brand": "BenQ",
+    "price": 799,
+    "discountPercentage": 0,
+    "rating": 3.83,
+    "stock": 43,
+    "weight": "5.05 kg",
+    "dimensions": "23.1 x 32.8 x 1.6 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "24\" Nano IPS, 1440p @ 144Hz, HDR400",
+    "description": "BenQ PD2706U: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "DisplayPort"
+    ],
+    "tags": [
+      "4k",
+      "monitor",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-09-04",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      }
+    ],
+    "image": "images/products/monitor-5.jpg"
+  },
+  {
+    "id": 90,
+    "title": "Gigabyte M27Q X",
+    "sku": "TV-MON-090",
+    "category": "Monitors",
+    "brand": "Gigabyte",
+    "price": 839,
+    "discountPercentage": 0,
+    "rating": 4.61,
+    "stock": 58,
+    "weight": "9.13 kg",
+    "dimensions": "57.5 x 25.9 x 4.0 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "32\" IPS, 1080p @ 165Hz, 98% DCI-P3",
+    "description": "Gigabyte M27Q X: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI"
+    ],
+    "tags": [
+      "4k",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 5,
+        "date": "2026-01-28",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      }
+    ],
+    "image": "images/products/monitor-1.jpg"
+  },
+  {
+    "id": 91,
+    "title": "AOC Q27G3XMN",
+    "sku": "TV-MON-091",
+    "category": "Monitors",
+    "brand": "AOC",
+    "price": 1529,
+    "discountPercentage": 0,
+    "rating": 4.04,
+    "stock": 47,
+    "weight": "4.79 kg",
+    "dimensions": "13.2 x 33.8 x 6.0 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "34\" ultrawide Nano IPS, 4K @ 75Hz, HDR True Black 400",
+    "description": "AOC Q27G3XMN: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI",
+      "DisplayPort"
+    ],
+    "tags": [
+      "color-accurate",
+      "monitor",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 4,
+        "date": "2026-04-03",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/monitor-2.jpg"
+  },
+  {
+    "id": 92,
+    "title": "ViewSonic VX2758A-2K-PRO",
+    "sku": "TV-MON-092",
+    "category": "Monitors",
+    "brand": "ViewSonic",
+    "price": 1219,
+    "discountPercentage": 0,
+    "rating": 3.94,
+    "stock": 16,
+    "weight": "5.23 kg",
+    "dimensions": "31.9 x 20.9 x 2.2 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "27\" OLED, 1080p @ 60Hz, 99% sRGB",
+    "description": "ViewSonic VX2758A-2K-PRO: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "DisplayPort"
+    ],
+    "tags": [
+      "4k",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-05-04",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      }
+    ],
+    "image": "images/products/monitor-3.jpg"
+  },
+  {
+    "id": 93,
+    "title": "Dell S2722DC",
+    "sku": "TV-MON-093",
+    "category": "Monitors",
+    "brand": "Dell",
+    "price": 1449,
+    "discountPercentage": 10,
+    "rating": 4.83,
+    "stock": 7,
+    "weight": "8.38 kg",
+    "dimensions": "22.6 x 27.7 x 7.6 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "34\" ultrawide IPS, 1440p @ 75Hz, HDR True Black 400",
+    "description": "Dell S2722DC: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI",
+      "DisplayPort"
+    ],
+    "tags": [
+      "gaming",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 3,
+        "date": "2026-10-14",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/monitor-4.jpg"
+  },
+  {
+    "id": 94,
+    "title": "LG 32UQ850-W",
+    "sku": "TV-MON-094",
+    "category": "Monitors",
+    "brand": "LG",
+    "price": 1569,
+    "discountPercentage": 0,
+    "rating": 3.99,
+    "stock": 17,
+    "weight": "4.23 kg",
+    "dimensions": "15.3 x 10.6 x 5.6 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "24\" OLED, 1440p @ 75Hz, HDR400",
+    "description": "LG 32UQ850-W: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI"
+    ],
+    "tags": [
+      "ultrawide",
+      "usb-c",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 5,
+        "date": "2026-03-08",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 4,
+        "date": "2026-11-20",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Timur B.",
+        "rating": 4,
+        "date": "2026-07-03",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/monitor-5.jpg"
+  },
+  {
+    "id": 95,
+    "title": "ASUS ROG Swift PG27AQDM",
+    "sku": "TV-MON-095",
+    "category": "Monitors",
+    "brand": "ASUS",
+    "price": 1099,
+    "discountPercentage": 9,
+    "rating": 4.26,
+    "stock": 21,
+    "weight": "5.81 kg",
+    "dimensions": "17.4 x 13.7 x 1.8 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "34\" ultrawide VA, 4K @ 144Hz, HDR True Black 400",
+    "description": "ASUS ROG Swift PG27AQDM: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "DisplayPort"
+    ],
+    "tags": [
+      "gaming",
+      "monitor",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 3,
+        "date": "2026-09-23",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/monitor-1.jpg"
+  },
+  {
+    "id": 96,
+    "title": "Samsung ViewFinity S9",
+    "sku": "TV-MON-096",
+    "category": "Monitors",
+    "brand": "Samsung",
+    "price": 939,
+    "discountPercentage": 0,
+    "rating": 3.91,
+    "stock": 13,
+    "weight": "3.61 kg",
+    "dimensions": "20.9 x 12.5 x 1.3 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "32\" Nano IPS, 4K @ 60Hz, 99% sRGB",
+    "description": "Samsung ViewFinity S9: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI"
+    ],
+    "tags": [
+      "ultrawide",
+      "4k",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-09-24",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 3,
+        "date": "2026-08-16",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/monitor-2.jpg"
+  },
+  {
+    "id": 97,
+    "title": "BenQ SW272U",
+    "sku": "TV-MON-097",
+    "category": "Monitors",
+    "brand": "BenQ",
+    "price": 1319,
+    "discountPercentage": 0,
+    "rating": 4.98,
+    "stock": 46,
+    "weight": "4.07 kg",
+    "dimensions": "27.0 x 29.5 x 3.3 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "34\" ultrawide Nano IPS, 1080p @ 75Hz, 99% sRGB",
+    "description": "BenQ SW272U: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI"
+    ],
+    "tags": [
+      "ultrawide",
+      "monitor",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 4,
+        "date": "2026-06-10",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-06-07",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-06-03",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/monitor-3.jpg"
+  },
+  {
+    "id": 98,
+    "title": "Gigabyte AORUS FO32U2P",
+    "sku": "TV-MON-098",
+    "category": "Monitors",
+    "brand": "Gigabyte",
+    "price": 1259,
+    "discountPercentage": 0,
+    "rating": 4.16,
+    "stock": 37,
+    "weight": "6.68 kg",
+    "dimensions": "17.0 x 15.2 x 5.8 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "27\" IPS, 4K @ 60Hz, 99% sRGB",
+    "description": "Gigabyte AORUS FO32U2P: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI"
+    ],
+    "tags": [
+      "ultrawide",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-10-22",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-03-21",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/monitor-4.jpg"
+  },
+  {
+    "id": 99,
+    "title": "AOC CU34G2X Ultrawide",
+    "sku": "TV-MON-099",
+    "category": "Monitors",
+    "brand": "AOC",
+    "price": 799,
+    "discountPercentage": 0,
+    "rating": 3.64,
+    "stock": 0,
+    "weight": "7.26 kg",
+    "dimensions": "9.8 x 19.8 x 4.9 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "32\" OLED, 1080p @ 75Hz, HDR400",
+    "description": "AOC CU34G2X Ultrawide: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI",
+      "DisplayPort"
+    ],
+    "tags": [
+      "gaming",
+      "4k",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-02-28",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-01-01",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      }
+    ],
+    "image": "images/products/monitor-5.jpg"
+  },
+  {
+    "id": 100,
+    "title": "ViewSonic VP2786-4K",
+    "sku": "TV-MON-100",
+    "category": "Monitors",
+    "brand": "ViewSonic",
+    "price": 599,
+    "discountPercentage": 0,
+    "rating": 3.77,
+    "stock": 17,
+    "weight": "8.17 kg",
+    "dimensions": "7.1 x 7.4 x 4.6 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "27\" VA, 1080p @ 240Hz, HDR400",
+    "description": "ViewSonic VP2786-4K: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI"
+    ],
+    "tags": [
+      "4k",
+      "color-accurate",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 3,
+        "date": "2026-09-22",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-10-15",
+        "comment": "Great value for the price, setup took two minutes."
+      }
+    ],
+    "image": "images/products/monitor-1.jpg"
+  },
+  {
+    "id": 101,
+    "title": "Dell P2425HE",
+    "sku": "TV-MON-101",
+    "category": "Monitors",
+    "brand": "Dell",
+    "price": 939,
+    "discountPercentage": 15,
+    "rating": 3.78,
+    "stock": 63,
+    "weight": "8.04 kg",
+    "dimensions": "43.3 x 20.4 x 1.3 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "32\" Nano IPS, 4K @ 165Hz, 98% DCI-P3",
+    "description": "Dell P2425HE: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "HDMI",
+      "DisplayPort"
+    ],
+    "tags": [
+      "usb-c",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Elena V.",
+        "rating": 4,
+        "date": "2026-02-02",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/monitor-2.jpg"
+  },
+  {
+    "id": 102,
+    "title": "Samsung Smart Monitor M8",
+    "sku": "TV-MON-102",
+    "category": "Monitors",
+    "brand": "Samsung",
+    "price": 269,
+    "discountPercentage": 0,
+    "rating": 4.98,
+    "stock": 56,
+    "weight": "4.32 kg",
+    "dimensions": "44.5 x 21.0 x 3.9 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "32\" OLED, 1440p @ 240Hz, 99% sRGB",
+    "description": "Samsung Smart Monitor M8: an external display that turns a laptop into a full desk setup. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "HDMI",
+      "DisplayPort"
+    ],
+    "tags": [
+      "gaming",
+      "4k",
+      "monitors"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 3,
+        "date": "2026-03-04",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 5,
+        "date": "2026-09-13",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Saule T.",
+        "rating": 5,
+        "date": "2026-08-02",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      }
+    ],
+    "image": "images/products/monitor-3.jpg"
+  },
+  {
+    "id": 103,
+    "title": "Logitech MX Keys S",
+    "sku": "TV-PER-103",
+    "category": "Peripherals",
+    "brand": "Logitech",
+    "price": 49,
+    "discountPercentage": 17,
+    "rating": 3.86,
+    "stock": 68,
+    "weight": "1.09 kg",
+    "dimensions": "28.2 x 36.7 x 5.7 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "Gasket-mounted, RGB backlight",
+    "description": "Logitech MX Keys S: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "2.4GHz",
+      "USB-C"
+    ],
+    "tags": [
+      "gaming",
+      "wireless",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-07-02",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Saule T.",
+        "rating": 3,
+        "date": "2026-02-17",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      }
+    ],
+    "image": "images/products/keyboard-2.jpg"
+  },
+  {
+    "id": 104,
+    "title": "Logitech MX Anywhere 3S",
+    "sku": "TV-PER-104",
+    "category": "Peripherals",
+    "brand": "Logitech",
+    "price": 89,
+    "discountPercentage": 0,
+    "rating": 4.85,
+    "stock": 73,
+    "weight": "0.99 kg",
+    "dimensions": "8.0 x 32.1 x 6.2 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2024,
+    "specs": "Ergonomic grip, 70-day battery",
+    "description": "Logitech MX Anywhere 3S: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "tags": [
+      "keyboard",
+      "mechanical",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana S.",
+        "rating": 5,
+        "date": "2026-05-23",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-08-04",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-01-04",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      }
+    ],
+    "image": "images/products/mouse-2.jpg"
+  },
+  {
+    "id": 105,
+    "title": "Keychron V1 Max",
+    "sku": "TV-PER-105",
+    "category": "Peripherals",
+    "brand": "Keychron",
+    "price": 49,
+    "discountPercentage": 0,
+    "rating": 3.96,
+    "stock": 31,
+    "weight": "0.85 kg",
+    "dimensions": "54.1 x 24.1 x 4.9 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Gasket-mounted, Multi-device pairing",
+    "description": "Keychron V1 Max: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "tags": [
+      "keyboard",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 5,
+        "date": "2026-05-13",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 4,
+        "date": "2026-05-07",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 4,
+        "date": "2026-03-05",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/keyboard-3.jpg"
+  },
+  {
+    "id": 106,
+    "title": "Keychron K2 Pro",
+    "sku": "TV-PER-106",
+    "category": "Peripherals",
+    "brand": "Keychron",
+    "price": 139,
+    "discountPercentage": 0,
+    "rating": 4.77,
+    "stock": 48,
+    "weight": "0.60 kg",
+    "dimensions": "15.7 x 31.8 x 6.0 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Mechanical hot-swap switches, RGB backlight",
+    "description": "Keychron K2 Pro: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "tags": [
+      "ergonomic",
+      "gaming",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Timur B.",
+        "rating": 4,
+        "date": "2026-09-10",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 3,
+        "date": "2026-07-06",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-09-22",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/keyboard-4.jpg"
+  },
+  {
+    "id": 107,
+    "title": "Razer DeathAdder V3",
+    "sku": "TV-PER-107",
+    "category": "Peripherals",
+    "brand": "Razer",
+    "price": 149,
+    "discountPercentage": 0,
+    "rating": 4.32,
+    "stock": 66,
+    "weight": "0.48 kg",
+    "dimensions": "56.0 x 37.3 x 7.7 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Ergonomic grip, Multi-device pairing",
+    "description": "Razer DeathAdder V3: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-A"
+    ],
+    "tags": [
+      "mechanical",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 4,
+        "date": "2026-08-11",
+        "comment": "Good, but the software could be better."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-08-12",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/mouse-3.jpg"
+  },
+  {
+    "id": 108,
+    "title": "Razer Basilisk V3 Pro",
+    "sku": "TV-PER-108",
+    "category": "Peripherals",
+    "brand": "Razer",
+    "price": 89,
+    "discountPercentage": 0,
+    "rating": 4.09,
+    "stock": 61,
+    "weight": "0.14 kg",
+    "dimensions": "45.2 x 35.3 x 5.5 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "8K DPI sensor, 70-day battery",
+    "description": "Razer Basilisk V3 Pro: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth"
+    ],
+    "tags": [
+      "wireless",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 4,
+        "date": "2026-10-11",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/mouse-4.jpg"
+  },
+  {
+    "id": 109,
+    "title": "SteelSeries Apex Pro TKL",
+    "sku": "TV-PER-109",
+    "category": "Peripherals",
+    "brand": "SteelSeries",
+    "price": 169,
+    "discountPercentage": 0,
+    "rating": 3.72,
+    "stock": 37,
+    "weight": "1.05 kg",
+    "dimensions": "38.6 x 5.4 x 6.1 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2026,
+    "specs": "Mechanical hot-swap switches, RGB backlight",
+    "description": "SteelSeries Apex Pro TKL: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "2.4GHz",
+      "USB-C"
+    ],
+    "tags": [
+      "gaming",
+      "mechanical",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 4,
+        "date": "2026-08-18",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Timur B.",
+        "rating": 5,
+        "date": "2026-01-23",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/keyboard-1.jpg"
+  },
+  {
+    "id": 110,
+    "title": "SteelSeries Aerox 5 Wireless",
+    "sku": "TV-PER-110",
+    "category": "Peripherals",
+    "brand": "SteelSeries",
+    "price": 249,
+    "discountPercentage": 23,
+    "rating": 4.83,
+    "stock": 72,
+    "weight": "0.23 kg",
+    "dimensions": "6.4 x 31.9 x 6.3 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "26K DPI optical sensor, Multi-device pairing",
+    "description": "SteelSeries Aerox 5 Wireless: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth"
+    ],
+    "tags": [
+      "keyboard",
+      "gaming",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 4,
+        "date": "2026-11-03",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 4,
+        "date": "2026-06-11",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 4,
+        "date": "2026-04-06",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/mouse-1.jpg"
+  },
+  {
+    "id": 111,
+    "title": "Corsair K70 RGB Pro",
+    "sku": "TV-PER-111",
+    "category": "Peripherals",
+    "brand": "Corsair",
+    "price": 89,
+    "discountPercentage": 0,
+    "rating": 4.74,
+    "stock": 34,
+    "weight": "0.60 kg",
+    "dimensions": "51.4 x 17.9 x 1.6 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Gasket-mounted, RGB backlight",
+    "description": "Corsair K70 RGB Pro: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth"
+    ],
+    "tags": [
+      "mouse",
+      "wireless",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 3,
+        "date": "2026-09-18",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-08-24",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 3,
+        "date": "2026-10-05",
+        "comment": "Battery life is better than advertised."
+      }
+    ],
+    "image": "images/products/keyboard-2.jpg"
+  },
+  {
+    "id": 112,
+    "title": "Corsair M75 Wireless",
+    "sku": "TV-PER-112",
+    "category": "Peripherals",
+    "brand": "Corsair",
+    "price": 219,
+    "discountPercentage": 0,
+    "rating": 4.83,
+    "stock": 37,
+    "weight": "0.76 kg",
+    "dimensions": "58.0 x 9.3 x 7.8 cm",
+    "warrantyInformation": "3-Year Advanced Exchange",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Ergonomic grip, PTFE feet",
+    "description": "Corsair M75 Wireless: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "2.4GHz",
+      "USB-C"
+    ],
+    "tags": [
+      "keyboard",
+      "gaming",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-01-11",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 5,
+        "date": "2026-11-19",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Ilya P.",
+        "rating": 4,
+        "date": "2026-06-03",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/mouse-2.jpg"
+  },
+  {
+    "id": 113,
+    "title": "Microsoft Ergonomic Keyboard",
+    "sku": "TV-PER-113",
+    "category": "Peripherals",
+    "brand": "Microsoft",
+    "price": 229,
+    "discountPercentage": 0,
+    "rating": 3.74,
+    "stock": 34,
+    "weight": "1.30 kg",
+    "dimensions": "8.5 x 39.1 x 1.1 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Gasket-mounted, RGB backlight",
+    "description": "Microsoft Ergonomic Keyboard: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "tags": [
+      "ergonomic",
+      "wireless",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 3,
+        "date": "2026-02-16",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Elena V.",
+        "rating": 3,
+        "date": "2026-06-26",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/keyboard-3.jpg"
+  },
+  {
+    "id": 114,
+    "title": "Microsoft Arc Mouse",
+    "sku": "TV-PER-114",
+    "category": "Peripherals",
+    "brand": "Microsoft",
+    "price": 149,
+    "discountPercentage": 0,
+    "rating": 3.64,
+    "stock": 18,
+    "weight": "0.28 kg",
+    "dimensions": "47.5 x 27.7 x 2.8 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "26K DPI optical sensor, PTFE feet",
+    "description": "Microsoft Arc Mouse: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth"
+    ],
+    "tags": [
+      "mouse",
+      "ergonomic",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Saule T.",
+        "rating": 5,
+        "date": "2026-09-18",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 4,
+        "date": "2026-10-03",
+        "comment": "Solid performance, a bit pricey but worth it."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 4,
+        "date": "2026-04-16",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/mouse-3.jpg"
+  },
+  {
+    "id": 115,
+    "title": "HyperX Alloy Origins 65",
+    "sku": "TV-PER-115",
+    "category": "Peripherals",
+    "brand": "HyperX",
+    "price": 139,
+    "discountPercentage": 7,
+    "rating": 4.02,
+    "stock": 51,
+    "weight": "1.11 kg",
+    "dimensions": "36.9 x 25.1 x 7.1 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "Low-profile switches, Multi-device pairing",
+    "description": "HyperX Alloy Origins 65: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth"
+    ],
+    "tags": [
+      "gaming",
+      "keyboard",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-04-15",
+        "comment": "Works perfectly with my laptop over USB-C."
+      },
+      {
+        "reviewer": "Marat Z.",
+        "rating": 3,
+        "date": "2026-08-12",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/keyboard-4.jpg"
+  },
+  {
+    "id": 116,
+    "title": "HyperX Pulsefire Haste 2",
+    "sku": "TV-PER-116",
+    "category": "Peripherals",
+    "brand": "HyperX",
+    "price": 219,
+    "discountPercentage": 18,
+    "rating": 4.39,
+    "stock": 69,
+    "weight": "1.11 kg",
+    "dimensions": "18.5 x 25.6 x 4.4 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "8K DPI sensor, PTFE feet",
+    "description": "HyperX Pulsefire Haste 2: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-C",
+      "Bluetooth"
+    ],
+    "tags": [
+      "keyboard",
+      "gaming",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana S.",
+        "rating": 4,
+        "date": "2026-07-21",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/mouse-4.jpg"
+  },
+  {
+    "id": 117,
+    "title": "NuPhy Air75 V2",
+    "sku": "TV-PER-117",
+    "category": "Peripherals",
+    "brand": "NuPhy",
+    "price": 239,
+    "discountPercentage": 25,
+    "rating": 3.86,
+    "stock": 27,
+    "weight": "0.15 kg",
+    "dimensions": "25.3 x 17.4 x 2.0 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Low-profile switches, Multi-device pairing",
+    "description": "NuPhy Air75 V2: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-A"
+    ],
+    "tags": [
+      "gaming",
+      "keyboard",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Marat Z.",
+        "rating": 3,
+        "date": "2026-04-20",
+        "comment": "Great value for the price, setup took two minutes."
+      },
+      {
+        "reviewer": "Aruzhan M.",
+        "rating": 3,
+        "date": "2026-05-04",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      }
+    ],
+    "image": "images/products/keyboard-1.jpg"
+  },
+  {
+    "id": 118,
+    "title": "NuPhy Halo75",
+    "sku": "TV-PER-118",
+    "category": "Peripherals",
+    "brand": "NuPhy",
+    "price": 169,
+    "discountPercentage": 14,
+    "rating": 4.62,
+    "stock": 8,
+    "weight": "0.15 kg",
+    "dimensions": "13.3 x 5.3 x 5.1 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships within 24 hours",
+    "returnPolicy": "30-Day Zero-Restocking-Fee Return",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2022,
+    "specs": "Gasket-mounted, Multi-device pairing",
+    "description": "NuPhy Halo75: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "USB-A"
+    ],
+    "tags": [
+      "gaming",
+      "keyboard",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-03-06",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Aidar K.",
+        "rating": 4,
+        "date": "2026-03-13",
+        "comment": "Exactly what my desk setup needed. Build quality is excellent."
+      },
+      {
+        "reviewer": "Timur B.",
+        "rating": 3,
+        "date": "2026-08-25",
+        "comment": "Good, but the software could be better."
+      }
+    ],
+    "image": "images/products/keyboard-2.jpg"
+  },
+  {
+    "id": 119,
+    "title": "Logitech G Pro X Superlight 2",
+    "sku": "TV-PER-119",
+    "category": "Peripherals",
+    "brand": "Logitech",
+    "price": 189,
+    "discountPercentage": 5,
+    "rating": 3.92,
+    "stock": 79,
+    "weight": "1.18 kg",
+    "dimensions": "32.1 x 6.0 x 2.3 cm",
+    "warrantyInformation": "1-Year Limited Warranty",
+    "shippingInformation": "Ships in 2–3 business days",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2023,
+    "specs": "26K DPI optical sensor, PTFE feet",
+    "description": "Logitech G Pro X Superlight 2: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "2.4GHz",
+      "USB-C"
+    ],
+    "tags": [
+      "gaming",
+      "keyboard",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Aidar K.",
+        "rating": 3,
+        "date": "2026-04-17",
+        "comment": "Solid performance, a bit pricey but worth it."
+      }
+    ],
+    "image": "images/products/mouse-1.jpg"
+  },
+  {
+    "id": 120,
+    "title": "Logitech Lift Vertical Mouse",
+    "sku": "TV-PER-120",
+    "category": "Peripherals",
+    "brand": "Logitech",
+    "price": 79,
+    "discountPercentage": 23,
+    "rating": 3.68,
+    "stock": 16,
+    "weight": "0.67 kg",
+    "dimensions": "22.2 x 22.1 x 0.8 cm",
+    "warrantyInformation": "2-Year Manufacturer Warranty",
+    "shippingInformation": "Ships in 1 week",
+    "returnPolicy": "14-Day Return Policy",
+    "minimumOrderQuantity": 1,
+    "releaseYear": 2025,
+    "specs": "Ergonomic grip, 70-day battery",
+    "description": "Logitech Lift Vertical Mouse: an input device for comfortable typing, gaming and precise control. Picked by the TechVault team for modern work, study and play setups.",
+    "connectivity": [
+      "Bluetooth",
+      "2.4GHz",
+      "USB-C"
+    ],
+    "tags": [
+      "mouse",
+      "ergonomic",
+      "peripherals"
+    ],
+    "reviews": [
+      {
+        "reviewer": "Dana S.",
+        "rating": 5,
+        "date": "2026-07-06",
+        "comment": "Battery life is better than advertised."
+      },
+      {
+        "reviewer": "Dana S.",
+        "rating": 4,
+        "date": "2026-02-21",
+        "comment": "Works perfectly with my laptop over USB-C."
+      }
+    ],
+    "image": "images/products/mouse-2.jpg"
+  }
+]
